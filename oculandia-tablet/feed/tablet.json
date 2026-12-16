@@ -1,45 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-15T17:59:36+0100",
- "aggiornato": "15 dic · 17:59",
+ "generato": "2026-12-16T08:58:54+0100",
+ "aggiornato": "16 dic · 08:58",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "aspettando-doomsday-fantastici-4-20261215",
-   "titolo": "I Fantastici 4: Gli Inizi",
-   "quando": "mar 15 dic · 20:45",
-   "giorno": "2026-12-15",
-   "ora": "20:45",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-fantastici-4-20261215",
-   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-fantastici-4-20261215",
-   "img": 9,
-   "img_v": "c3d9b657"
-  },
-  {
-   "id": "spook-em-up-vrchat-20261215",
-   "titolo": "Spook Em Up · Dopo i Fantastici 4",
-   "quando": "mar 15 dic · 23:00",
-   "giorno": "2026-12-15",
-   "ora": "23:00",
-   "tipo": "Serata",
-   "dove": "VRChat",
-   "testo": "Dopo i Fantastici 4 ci spostiamo su VRChat: partite a round nella villa stregata di Crazium. PC e Quest. Il link apre il mondo; l’istanza non è ancora aperta.",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/news/spook-em-up-vrchat-dopo-marvel-15-dicembre-2026",
-   "link_corto": "oculandiavr.it/news/spook-em-up-vrchat-dopo-marvel-15-dicembre-2026",
-   "img": 2,
-   "img_v": "a6ad5bde"
-  },
   {
    "id": "astral-christmas-2026-12-19",
    "titolo": "Natale in VRChat · Astral × Club Italia",
@@ -166,6 +134,38 @@
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 1,
+   "img_v": "c709ef7b"
+  },
+  {
+   "id": "harry-potter-pietra-filosofale-episodio-4-20270111",
+   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 4",
+   "quando": "lun 11 gen · 22:00",
+   "giorno": "2027-01-11",
+   "ora": "22:00",
+   "tipo": "Community",
+   "dove": "VRChat e Bigscreen · dettagli in arrivo",
+   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-4",
+   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-4",
+   "img": 2,
+   "img_v": "fa51b642"
+  },
+  {
+   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270118",
+   "titolo": "Anime Night",
+   "quando": "lun 18 gen – 19 gen",
+   "giorno": "2027-01-18",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 9,
    "img_v": "c709ef7b"
   },
   {
