@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-16T08:58:54+0100",
- "aggiornato": "16 dic · 08:58",
+ "generato": "2026-12-17T15:16:38+0100",
+ "aggiornato": "17 dic · 15:16",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "iron-rebellion-rinviata-327aa",
+   "titolo": "Iron Rebellion: rinviata la versione per PlayStation VR2",
+   "data": "17 dic",
+   "cat": "Giochi",
+   "riga": "Black Beach Studio ha annunciato il rinvio della versione di Iron Rebellion per PlayStation VR2. L’annuncio è comparso nella comunicazione…",
+   "testo": "Black Beach Studio ha annunciato il rinvio della versione di Iron Rebellion per PlayStation VR2. L’annuncio è comparso nella comunicazione sulla disponibilità di Faction Wars per PC VR tramite Steam e Quest. In un post separato su Reddit, il ritardo è stato attribuito a «problemi tecnici con il team Sony». Black Beach aveva confermato che al lancio la versione PS VR2 non avrebbe supportato alcune funzioni…",
+   "link": "https://oculandiavr.it/n/iron-rebellion-rinviata-327aa",
+   "link_corto": "oculandiavr.it/n/iron-rebellion-rinviata-327aa",
+   "img": 6,
+   "img_v": "0a7909cd"
+  },
+  {
+   "id": "exd-extra-dimensional-738bb",
+   "titolo": "EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre",
+   "data": "17 dic",
+   "cat": "Giochi",
+   "riga": "L’avventura fantasy d’azione EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre. Lo sviluppatore Lords of Illusion ha…",
+   "testo": "L’avventura fantasy d’azione EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre. Lo sviluppatore Lords of Illusion ha annunciato il supporto alla risposta aptica del visore, ai grilletti adattivi dei controller e al rendering foveato dinamico basato sul tracciamento oculare. EXD - Extra Dimensional è già disponibile su Steam per PC VR e arriverà su PlayStation VR2 il 29 dicembre. UploadVR ha dato al…",
+   "link": "https://oculandiavr.it/n/exd-extra-dimensional-738bb",
+   "link_corto": "oculandiavr.it/n/exd-extra-dimensional-738bb",
+   "img": 8,
+   "img_v": "3d31728e"
+  },
+  {
    "id": "crisis-brigade-3-f85d9",
    "titolo": "Crisis Brigade 3: Revolutions, sparatutto VR con un livello in solitaria",
    "data": "14 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/ronin-1999-gioco-e65a4",
    "img": 7,
    "img_v": "23c1efd7"
-  },
-  {
-   "id": "synth-riders-pack-f8ca8",
-   "titolo": "Synth Riders: pack Coldplay con una nuova esperienza visiva",
-   "data": "10 dic",
-   "cat": "Giochi",
-   "riga": "Coldplay è il nuovo pack musicale per Synth Riders, un gioco ritmico in realtà virtuale. Paradise include una nuova esperienza visiva…",
-   "testo": "Coldplay è il nuovo pack musicale per Synth Riders, un gioco ritmico in realtà virtuale. Paradise include una nuova esperienza visiva subacquea. Il pack Coldplay è disponibile in bundle completo per Quest, PS VR2 e PC VR. I singoli brani si possono acquistare a 1.99 $ ciascuno. L’esperienza visiva per Paradise costa 2.99 $.",
-   "link": "https://oculandiavr.it/n/synth-riders-pack-f8ca8",
-   "link_corto": "oculandiavr.it/n/synth-riders-pack-f8ca8",
-   "img": 6,
-   "img_v": "a916083c"
-  },
-  {
-   "id": "spectrance-porta-quest-2b4b5",
-   "titolo": "Spectrance porta su Quest un’esperienza creativa con tracciamento delle mani",
-   "data": "10 dic",
-   "cat": "Giochi",
-   "riga": "Sviluppato da Matt Foreman di Space Age Interactive, Spectrance è un’esperienza creativa in cui si manipolano con le mani migliaia di…",
-   "testo": "Sviluppato da Matt Foreman di Space Age Interactive, Spectrance è un’esperienza creativa in cui si manipolano con le mani migliaia di particelle colorate, senza obiettivi né punteggi. Oltre alla modalità in realtà mista, ci sono tre ambienti immersivi: Outer Space, Liminal e Black Void. Foreman afferma che Spectrance simula 10.976 particelle a 90 Hz su Quest 3. Spectrance è disponibile sul Meta Horizon Store per…",
-   "link": "https://oculandiavr.it/n/spectrance-porta-quest-2b4b5",
-   "link_corto": "oculandiavr.it/n/spectrance-porta-quest-2b4b5",
-   "img": 8,
-   "img_v": "fda693ce"
   }
  ]
 }
