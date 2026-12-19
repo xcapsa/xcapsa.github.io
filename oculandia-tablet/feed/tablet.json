@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-17T15:16:38+0100",
- "aggiornato": "17 dic · 15:16",
+ "generato": "2026-12-19T19:47:05+0100",
+ "aggiornato": "19 dic · 19:47",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,18 @@
  ],
  "news": [
   {
+   "id": "the-vanishing-edge-6d23c",
+   "titolo": "The Vanishing Edge porta su Apple Vision Pro un’esperienza immersiva sull’Artico",
+   "data": "19 dic",
+   "cat": "Hardware",
+   "riga": "Con The Vanishing Edge si può accompagnare Bill Weir, Chief Climate Correspondent di CNN, in una spedizione da Svalbard, in Norvegia, fino…",
+   "testo": "Con The Vanishing Edge si può accompagnare Bill Weir, Chief Climate Correspondent di CNN, in una spedizione da Svalbard, in Norvegia, fino al margine della banchisa artica. The Vanishing Edge è un’esperienza Immersive Video di 27 minuti, disponibile gratis nell’app Apple TV per Apple Vision Pro. L’autore racconta che, durante l’esperienza, che dura quasi trenta minuti, gli altri partecipanti non si accorgono della…",
+   "link": "https://oculandiavr.it/n/the-vanishing-edge-6d23c",
+   "link_corto": "oculandiavr.it/n/the-vanishing-edge-6d23c",
+   "img": 7,
+   "img_v": "49a153dd"
+  },
+  {
    "id": "iron-rebellion-rinviata-327aa",
    "titolo": "Iron Rebellion: rinviata la versione per PlayStation VR2",
    "data": "17 dic",
@@ -309,18 +321,6 @@
    "link_corto": "oculandiavr.it/n/loop-one-done-7c263",
    "img": 5,
    "img_v": "2bb81bfd"
-  },
-  {
-   "id": "ronin-1999-gioco-e65a4",
-   "titolo": "Ronin 1999, gioco VR di parkour e samurai, arriva su Quest a gennaio",
-   "data": "11 dic",
-   "cat": "Giochi",
-   "riga": "Il trailer di presentazione offre un primo sguardo a Ronin 1999, un gioco d’azione VR a tema samurai noir in arrivo su Quest a gennaio…",
-   "testo": "Il trailer di presentazione offre un primo sguardo a Ronin 1999, un gioco d’azione VR a tema samurai noir in arrivo su Quest a gennaio. Presentato per la prima volta all’UploadVR Showcase, è un gioco d’azione noir in bianco e nero in cui si salta tra i tetti e si affrontano demoni giapponesi. Gli attacchi concatenati permettono di restare in aria: se si smette di combattere, si cade. Il gioco è stato annunciato per…",
-   "link": "https://oculandiavr.it/n/ronin-1999-gioco-e65a4",
-   "link_corto": "oculandiavr.it/n/ronin-1999-gioco-e65a4",
-   "img": 7,
-   "img_v": "23c1efd7"
   }
  ]
 }
