@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-21T18:08:54+0100",
- "aggiornato": "21 dic · 18:08",
+ "generato": "2026-12-22T00:47:01+0100",
+ "aggiornato": "22 dic · 00:47",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -17,7 +17,7 @@
    "tipo": "Film",
    "dove": "Bigscreen",
    "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
-   "in_corso": false,
+   "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
@@ -33,7 +33,7 @@
    "tipo": "Community",
    "dove": "VRChat",
    "testo": "Musica trap dal vivo in VRChat. Organizza: Club Italia. Evento esterno su VRChat: per entrare, consulta gli organizzatori. Nessuna prenotazione Oculandia.",
-   "in_corso": false,
+   "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/natale-vrchat-italia-2026#vtrap",
    "link_corto": "oculandiavr.it/natale-vrchat-italia-2026#vtrap",
