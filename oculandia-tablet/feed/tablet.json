@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-22T07:33:27+0100",
- "aggiornato": "22 dic · 07:33",
+ "generato": "2026-12-22T15:33:00+0100",
+ "aggiornato": "22 dic · 15:33",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "wade-accesso-anticipato-f5658",
+   "titolo": "Wade arriva in Accesso anticipato su Steam: pesca VR tra quattro pozze",
+   "data": "22 dic",
+   "cat": "Giochi",
+   "riga": "Wade è arrivato in Accesso anticipato su Steam il 21 dicembre, giusto in tempo per un altro inverno in Québec. Con un visore si può…",
+   "testo": "Wade è arrivato in Accesso anticipato su Steam il 21 dicembre, giusto in tempo per un altro inverno in Québec. Con un visore si può pescare in quattro pozze lungo il fiume Matane e osservare i pesci sott’acqua mentre decidono se abboccare. Il gioco usa controller tracciati e richiede spazio per giocare in piedi. Per collegare Meta Quest 3 al PC da gioco, lo sviluppatore indica Air Link o un cavo Link.",
+   "link": "https://oculandiavr.it/n/wade-accesso-anticipato-f5658",
+   "link_corto": "oculandiavr.it/n/wade-accesso-anticipato-f5658",
+   "img": 4,
+   "img_v": "c7b3ef2c"
+  },
+  {
+   "id": "pavlov-update-35-67da6",
+   "titolo": "Pavlov: con Update 35 puoi controllare un bot dopo essere stato eliminato",
+   "data": "22 dic",
+   "cat": "Software",
+   "riga": "In Search and Destroy, se un bot è ancora in gioco, dopo essere stato eliminato puoi prenderne il controllo e tornare subito allo…",
+   "testo": "In Search and Destroy, se un bot è ancora in gioco, dopo essere stato eliminato puoi prenderne il controllo e tornare subito allo sparatutto VR. Con Update 35, anche i bot hanno imparato a ricaricare le armi. Puoi controllare un personaggio già presente sulla mappa. Se nella partita sono tutti umani, non c’è nessun bot da controllare. Le note riguardano la versione PC VR. L’annuncio non chiarisce quali modifiche…",
+   "link": "https://oculandiavr.it/n/pavlov-update-35-67da6",
+   "link_corto": "oculandiavr.it/n/pavlov-update-35-67da6",
+   "img": 5,
+   "img_v": "8814a54f"
+  },
+  {
    "id": "the-vanishing-edge-6d23c",
    "titolo": "The Vanishing Edge porta su Apple Vision Pro un’esperienza immersiva sull’Artico",
    "data": "19 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/havenfall-isles-demo-500bb",
    "img": 10,
    "img_v": "f559087e"
-  },
-  {
-   "id": "cloverpit-vr-atteso-499c1",
-   "titolo": "CloverPit VR è atteso su Quest e PC VR all’inizio del 2027",
-   "data": "11 dic",
-   "cat": "Giochi",
-   "riga": "Panik Arcade e Future Friends Games hanno annunciato CloverPit VR, la versione in realtà virtuale del roguelite CloverPit, in arrivo su…",
-   "testo": "Panik Arcade e Future Friends Games hanno annunciato CloverPit VR, la versione in realtà virtuale del roguelite CloverPit, in arrivo su Quest e PC VR tramite Steam all’inizio del 2027. Annunciato durante l’UploadVR Games Showcase, CloverPit VR è un simulatore di debiti senza fine. Il giocatore è intrappolato in una cella arrugginita con una slot machine e un bancomat. Alla fine di ogni turno, il giocatore deve…",
-   "link": "https://oculandiavr.it/n/cloverpit-vr-atteso-499c1",
-   "link_corto": "oculandiavr.it/n/cloverpit-vr-atteso-499c1",
-   "img": 4,
-   "img_v": "5bb27420"
-  },
-  {
-   "id": "loop-one-done-7c263",
-   "titolo": "Loop One: Done esce dall’Accesso anticipato e aggiunge la produzione di chip in VR",
-   "data": "11 dic",
-   "cat": "Software",
-   "riga": "Loop One: Done è uscito dall’Accesso anticipato: il gioco trasforma la stanza in un’area di produzione. Con l’ultimo aggiornamento, i…",
-   "testo": "Loop One: Done è uscito dall’Accesso anticipato: il gioco trasforma la stanza in un’area di produzione. Con l’ultimo aggiornamento, i giocatori possono lavorare la silice lungo una catena di produzione di chip e costruire server per una torre. La fabbrica può essere allestita in realtà virtuale oppure integrata nell’ambiente reale tramite la realtà mista. Le note dello sviluppatore dell’8 dicembre descrivono il…",
-   "link": "https://oculandiavr.it/n/loop-one-done-7c263",
-   "link_corto": "oculandiavr.it/n/loop-one-done-7c263",
-   "img": 5,
-   "img_v": "2bb81bfd"
   }
  ]
 }
