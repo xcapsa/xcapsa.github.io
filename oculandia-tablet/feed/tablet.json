@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-22T15:33:00+0100",
- "aggiornato": "22 dic · 15:33",
+ "generato": "2026-12-22T21:30:36+0100",
+ "aggiornato": "22 dic · 21:30",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -17,12 +17,28 @@
    "tipo": "Community",
    "dove": "VRChat",
    "testo": "Giochi, chiacchiere e un po’ di relax con Celestia. Organizza: Celestia. Evento esterno su VRChat: per entrare, consulta gli organizzatori. Nessuna prenotazione Oculandia.",
-   "in_corso": false,
+   "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/natale-vrchat-italia-2026#celestia",
    "link_corto": "oculandiavr.it/natale-vrchat-italia-2026#celestia",
    "img": 4,
    "img_v": "4d08d0a0"
+  },
+  {
+   "id": "squalo-oro-villa-oculandia-20261222",
+   "titolo": "Pesca lo squalo d’oro e vinci VRChat+",
+   "quando": "mar 22 dic",
+   "giorno": "2026-12-22",
+   "ora": "",
+   "tipo": "Community",
+   "dove": "VRChat",
+   "testo": "Nella sala giochi al piano −1 della Villa Oculandia sono comparsi due squali d’oro: uno per ciascuna gru acchiappa-pupazzi. Chi ne pesca uno riceve un mese di VRChat+. Hai cinque tentativi ogni cinque minuti. L’iniziativa vale…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events",
+   "link_corto": "oculandiavr.it/events",
+   "img": 12,
+   "img_v": "0267d51d"
   },
   {
    "id": "natale-vrchat-italia-2026-tombola",
@@ -183,25 +199,21 @@
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 3,
    "img_v": "c709ef7b"
-  },
-  {
-   "id": "harry-potter-pietra-filosofale-episodio-5-20270118",
-   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 5",
-   "quando": "lun 18 gen · 22:00",
-   "giorno": "2027-01-18",
-   "ora": "22:00",
-   "tipo": "Community",
-   "dove": "VRChat e Bigscreen · dettagli in arrivo",
-   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
-   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
-   "img": 12,
-   "img_v": "f9adbea4"
   }
  ],
  "news": [
+  {
+   "id": "am-cat-vacation-e3834",
+   "titolo": "I Am Cat: Vacation porta il gatto in spiaggia e sott’acqua",
+   "data": "22 dic",
+   "cat": "Giochi",
+   "riga": "New Folder Games ha pubblicato I Am Cat: Vacation su Steam il 18 dicembre. Il gioco per PC VR costa 14,99 $ e porta al mare Granny, suo…",
+   "testo": "New Folder Games ha pubblicato I Am Cat: Vacation su Steam il 18 dicembre. Il gioco per PC VR costa 14,99 $ e porta al mare Granny, suo nipote e un gatto che nuota sorprendentemente bene. Sulla spiaggia si possono costruire castelli di sabbia e scavare alla ricerca di tesori; la descrizione su Steam lascia da scoprire gran parte di ciò che si trova sott’acqua. Questa versione è per giocatore singolo e richiede un…",
+   "link": "https://oculandiavr.it/n/am-cat-vacation-e3834",
+   "link_corto": "oculandiavr.it/n/am-cat-vacation-e3834",
+   "img": 10,
+   "img_v": "edf576d7"
+  },
   {
    "id": "wade-accesso-anticipato-f5658",
    "titolo": "Wade arriva in Accesso anticipato su Steam: pesca VR tra quattro pozze",
@@ -309,18 +321,6 @@
    "link_corto": "oculandiavr.it/n/steamvr-2-19-9cada",
    "img": 3,
    "img_v": "1ea4ffcc"
-  },
-  {
-   "id": "havenfall-isles-demo-500bb",
-   "titolo": "Havenfall Isles: demo gratuita prima dell’Early Access del 14 gennaio",
-   "data": "11 dic",
-   "cat": "Mercato",
-   "riga": "Chi ha un visore Quest può provare gratis una parte di Havenfall Isles, un’avventura agricola in VR ambientata su isole galleggianti. La…",
-   "testo": "Chi ha un visore Quest può provare gratis una parte di Havenfall Isles, un’avventura agricola in VR ambientata su isole galleggianti. La demo è disponibile da ora. L’uscita in Early Access è prevista per il 14 gennaio 2027. UploadVR riferisce che l’Early Access è previsto su Quest 3 e 3S. I contenuti del gioco completo potrebbero ancora cambiare. L’annuncio non indica il prezzo del gioco completo.",
-   "link": "https://oculandiavr.it/n/havenfall-isles-demo-500bb",
-   "link_corto": "oculandiavr.it/n/havenfall-isles-demo-500bb",
-   "img": 10,
-   "img_v": "f559087e"
   }
  ]
 }
