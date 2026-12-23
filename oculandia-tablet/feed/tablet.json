@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-23T01:42:00+0100",
- "aggiornato": "23 dic · 01:42",
+ "generato": "2026-12-23T21:35:22+0100",
+ "aggiornato": "23 dic · 21:35",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -23,6 +23,22 @@
    "link_corto": "oculandiavr.it/natale-vrchat-italia-2026#tombola",
    "img": 6,
    "img_v": "571a7859"
+  },
+  {
+   "id": "gatto-oro-villa-oculandia-20261223",
+   "titolo": "Pesca il gatto d’oro e vinci VRChat+",
+   "quando": "mer 23 dic",
+   "giorno": "2026-12-23",
+   "ora": "",
+   "tipo": "Community",
+   "dove": "VRChat",
+   "testo": "Stasera torna la caccia al tesoro nella Villa Oculandia! Pesca il gatto d’oro e vinci un mese di VRChat+. Solo nell’istanza di gruppo Oculandia; mostra il pupazzo a uno staffer presente in stanza. Cinque tentativi ogni cinque minuti. Gli…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events",
+   "link_corto": "oculandiavr.it/events",
+   "img": 12,
+   "img_v": "8348a17a"
   },
   {
    "id": "natale-vrchat-italia-2026-raduno",
@@ -183,25 +199,81 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
    "img": 4,
    "img_v": "f9adbea4"
-  },
-  {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270125",
-   "titolo": "Anime Night",
-   "quando": "lun 25 gen – 26 gen",
-   "giorno": "2027-01-25",
-   "ora": "21:00",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/events?tipo=film",
-   "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 12,
-   "img_v": "c709ef7b"
   }
  ],
  "news": [
+  {
+   "id": "itch-it-4314110db589",
+   "titolo": "3 giochi per PC gratis da tenere su itch.io",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Il 23 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Rewild alla tua raccolta…",
+   "testo": "Il 23 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Rewild alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-4314110db589",
+   "link_corto": "oculandiavr.it/n/itch-it-4314110db589",
+   "img": 1,
+   "img_v": "796709fa"
+  },
+  {
+   "id": "meta-it-517e23cab7f7",
+   "titolo": "Meta Quest, altri 71 giochi a meno di metà prezzo",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Band Space passa da 19,99 € a 1,99 € fino al 3 gennaio. Tra le altre offerte trovi Terra Alia: A…",
+   "testo": "Nello store italiano di Meta Quest, Band Space passa da 19,99 € a 1,99 € fino al 3 gennaio. Tra le altre offerte trovi Terra Alia: A Multilingual Adventure a 4,99 €, Witchblood a 4,99 €, PathCraft a 1,99 € e Daedalus a 2,99 €. Con queste aggiunte le offerte attive al 23 dicembre salgono a 206. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel…",
+   "link": "https://oculandiavr.it/n/meta-it-517e23cab7f7",
+   "link_corto": "oculandiavr.it/n/meta-it-517e23cab7f7",
+   "img": 2,
+   "img_v": "aa326fad"
+  },
+  {
+   "id": "meta-it-422f4f5389c4",
+   "titolo": "Meta Quest, 135 giochi con sconti oltre il 50%",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Assassin’s Creed Nexus VR passa da 39,99 € a 17,99 € fino al 3 gennaio. Tra le altre offerte trovi…",
+   "testo": "Nello store italiano di Meta Quest, Assassin’s Creed Nexus VR passa da 39,99 € a 17,99 € fino al 3 gennaio. Tra le altre offerte trovi Pistol Whip a 10,99 €, Demeo a 8,99 €, Star Wars: Tales from the Galaxy's Edge a 8,99 € e Green Hell VR a 4,99 €. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store. Star Wars: Beyond…",
+   "link": "https://oculandiavr.it/n/meta-it-422f4f5389c4",
+   "link_corto": "oculandiavr.it/n/meta-it-422f4f5389c4",
+   "img": 3,
+   "img_v": "89a8382c"
+  },
+  {
+   "id": "itch-it-d945d6dec803",
+   "titolo": "161 giochi per PC gratis da tenere su itch.io",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Il 23 dicembre abbiamo aggiunto 161 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Easy as Pi alla tua raccolta…",
+   "testo": "Il 23 dicembre abbiamo aggiunto 161 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Easy as Pi alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. In Easy as Pi hai 3,14 secondi per superare ogni livello. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che…",
+   "link": "https://oculandiavr.it/n/itch-it-d945d6dec803",
+   "link_corto": "oculandiavr.it/n/itch-it-d945d6dec803",
+   "img": 6,
+   "img_v": "eaeb10f1"
+  },
+  {
+   "id": "steam-it-bff3177c35bd",
+   "titolo": "Saldi Steam, 1.050 giochi VR con sconti oltre il 50%",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Il 23 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 1050 giochi per PC con supporto VR e sconti superiori al 50%. Per…",
+   "testo": "Il 23 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 1050 giochi per PC con supporto VR e sconti superiori al 50%. Per Half-Life: Alyx lo sconto è del 75%. Il prezzo scende da 57,99 € a 14,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. La stessa scadenza vale per After the Fall a 2,99 € (−85%), Arizona Sunshine VR 2 a 7,49 € (−75%), Fallout 4 VR a 14,99 € (−75%) e SUPERHOT VR a 8,99 €…",
+   "link": "https://oculandiavr.it/n/steam-it-bff3177c35bd",
+   "link_corto": "oculandiavr.it/n/steam-it-bff3177c35bd",
+   "img": 8,
+   "img_v": "926945ce"
+  },
+  {
+   "id": "epic-fortune-seller-a298049046",
+   "titolo": "Fortune Seller gratis su Epic fino al 24 dicembre",
+   "data": "23 dic",
+   "cat": "Giochi",
+   "riga": "Su Epic Games Store puoi aggiungere Fortune Seller alla tua libreria per PC a 0 € fino alle 17:00 del 24 dicembre 2026, ora italiana…",
+   "testo": "Su Epic Games Store puoi aggiungere Fortune Seller alla tua libreria per PC a 0 € fino alle 17:00 del 24 dicembre 2026, ora italiana. Disponi le tue antichità nello spazio limitato seguendo uno stile simile al Tetris per ottimizzare ogni singolo slot. Una disposizione sbagliata dell'inventario ti costa la vita mentre cerchi di vendere le reliquie giuste ai clienti. Gestisci ogni affare con attenzione per sbloccare…",
+   "link": "https://oculandiavr.it/n/epic-fortune-seller-a298049046",
+   "link_corto": "oculandiavr.it/n/epic-fortune-seller-a298049046",
+   "img": 9,
+   "img_v": "6d666c89"
+  },
   {
    "id": "am-cat-vacation-e3834",
    "titolo": "I Am Cat: Vacation porta il gatto in spiaggia e sott’acqua",
@@ -249,78 +321,6 @@
    "link_corto": "oculandiavr.it/n/the-vanishing-edge-6d23c",
    "img": 7,
    "img_v": "49a153dd"
-  },
-  {
-   "id": "iron-rebellion-rinviata-327aa",
-   "titolo": "Iron Rebellion: rinviata la versione per PlayStation VR2",
-   "data": "17 dic",
-   "cat": "Giochi",
-   "riga": "Black Beach Studio ha annunciato il rinvio della versione di Iron Rebellion per PlayStation VR2. L’annuncio è comparso nella comunicazione…",
-   "testo": "Black Beach Studio ha annunciato il rinvio della versione di Iron Rebellion per PlayStation VR2. L’annuncio è comparso nella comunicazione sulla disponibilità di Faction Wars per PC VR tramite Steam e Quest. In un post separato su Reddit, il ritardo è stato attribuito a «problemi tecnici con il team Sony». Black Beach aveva confermato che al lancio la versione PS VR2 non avrebbe supportato alcune funzioni…",
-   "link": "https://oculandiavr.it/n/iron-rebellion-rinviata-327aa",
-   "link_corto": "oculandiavr.it/n/iron-rebellion-rinviata-327aa",
-   "img": 6,
-   "img_v": "0a7909cd"
-  },
-  {
-   "id": "exd-extra-dimensional-738bb",
-   "titolo": "EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre",
-   "data": "17 dic",
-   "cat": "Giochi",
-   "riga": "L’avventura fantasy d’azione EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre. Lo sviluppatore Lords of Illusion ha…",
-   "testo": "L’avventura fantasy d’azione EXD - Extra Dimensional arriva su PlayStation VR2 il 29 dicembre. Lo sviluppatore Lords of Illusion ha annunciato il supporto alla risposta aptica del visore, ai grilletti adattivi dei controller e al rendering foveato dinamico basato sul tracciamento oculare. EXD - Extra Dimensional è già disponibile su Steam per PC VR e arriverà su PlayStation VR2 il 29 dicembre. UploadVR ha dato al…",
-   "link": "https://oculandiavr.it/n/exd-extra-dimensional-738bb",
-   "link_corto": "oculandiavr.it/n/exd-extra-dimensional-738bb",
-   "img": 8,
-   "img_v": "3d31728e"
-  },
-  {
-   "id": "crisis-brigade-3-f85d9",
-   "titolo": "Crisis Brigade 3: Revolutions, sparatutto VR con un livello in solitaria",
-   "data": "14 dic",
-   "cat": "Giochi",
-   "riga": "Crisis Brigade 3: Revolutions riporta la serie alle origini arcade con uno sparatutto VR basato su coperture e scontri rapidi. L’attuale…",
-   "testo": "Crisis Brigade 3: Revolutions riporta la serie alle origini arcade con uno sparatutto VR basato su coperture e scontri rapidi. L’attuale versione in accesso anticipato su Steam offre un solo livello giocabile in solitaria. Combattimenti, bilanciamento e rifinitura sono ancora in fase di revisione. La pagina Steam non indica quando arriverà la modalità cooperativa, quindi non è confermato che si possa giocare con un…",
-   "link": "https://oculandiavr.it/n/crisis-brigade-3-f85d9",
-   "link_corto": "oculandiavr.it/n/crisis-brigade-3-f85d9",
-   "img": 1,
-   "img_v": "281f8782"
-  },
-  {
-   "id": "dream-hackers-vr-02f67",
-   "titolo": "Dream Hackers VR mostra la missione finale e offre una demo gratuita su PC VR",
-   "data": "13 dic",
-   "cat": "Mercato",
-   "riga": "Dream Hackers VR ha presentato un’anteprima della quinta e ultima missione, The Rise of the Black Moon, in vista dell’uscita prevista per…",
-   "testo": "Dream Hackers VR ha presentato un’anteprima della quinta e ultima missione, The Rise of the Black Moon, in vista dell’uscita prevista per la primavera 2027. La demo gratuita per PC VR è già disponibile su Steam e permette di provare il combattimento. La fonte non conferma che includa la missione finale. I requisiti minimi per PC indicati su Steam comprendono Windows 10, 16 GB di RAM, una GeForce GTX 1080 da 8 GB…",
-   "link": "https://oculandiavr.it/n/dream-hackers-vr-02f67",
-   "link_corto": "oculandiavr.it/n/dream-hackers-vr-02f67",
-   "img": 2,
-   "img_v": "5e1f1793"
-  },
-  {
-   "id": "brushhammer-demo-gratuit-78d47",
-   "titolo": "BrushHammer: demo gratuita e pittura di miniature in VR su PC",
-   "data": "12 dic",
-   "cat": "Giochi",
-   "riga": "La demo gratuita di BrushHammer Miniature Painter è disponibile su Steam. I giocatori possono scegliere miniature originali e dipingerle…",
-   "testo": "La demo gratuita di BrushHammer Miniature Painter è disponibile su Steam. I giocatori possono scegliere miniature originali e dipingerle con colori e pennelli regolabili per creare dettagli più fini. Soliton dichiara che il gioco è stato testato e convalidato per tutte e tre le generazioni di visori Quest e per Valve Index.",
-   "link": "https://oculandiavr.it/n/brushhammer-demo-gratuit-78d47",
-   "link_corto": "oculandiavr.it/n/brushhammer-demo-gratuit-78d47",
-   "img": 9,
-   "img_v": "27bc520d"
-  },
-  {
-   "id": "steamvr-2-19-9cada",
-   "titolo": "SteamVR 2.19.7 corregge problemi con overlay e visori",
-   "data": "12 dic",
-   "cat": "Hardware",
-   "riga": "Corretta la dissolvenza della dashboard e degli overlay con PICO Connect. Risolti gravi problemi visivi sui visori Somnium VR1. Risolti…",
-   "testo": "Corretta la dissolvenza della dashboard e degli overlay con PICO Connect. Risolti gravi problemi visivi sui visori Somnium VR1. Risolti alcuni casi in cui gli overlay non venivano visualizzati correttamente. Risolti gli arresti anomali con WayVR, OpenVRDesktopViewer e altri strumenti per overlay su Linux.",
-   "link": "https://oculandiavr.it/n/steamvr-2-19-9cada",
-   "link_corto": "oculandiavr.it/n/steamvr-2-19-9cada",
-   "img": 3,
-   "img_v": "1ea4ffcc"
   }
  ]
 }
