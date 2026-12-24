@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-24T01:46:16+0100",
- "aggiornato": "24 dic · 01:46",
+ "generato": "2026-12-24T08:19:19+0100",
+ "aggiornato": "24 dic · 08:19",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,90 @@
  ],
  "news": [
   {
+   "id": "itch-it-57166692b884",
+   "titolo": "Holdnaught gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Holdnaught alla tua raccolta gratuitamente fino al 30 dicembre alle 06:59, ora italiana. Per conservare il gioco, accedi a…",
+   "testo": "Puoi aggiungere Holdnaught alla tua raccolta gratuitamente fino al 30 dicembre alle 06:59, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-57166692b884",
+   "link_corto": "oculandiavr.it/n/itch-it-57166692b884",
+   "img": 2,
+   "img_v": "60f0e613"
+  },
+  {
+   "id": "itch-it-e8ddfbc4428f",
+   "titolo": "Core Miner gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Core Miner alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a…",
+   "testo": "Puoi aggiungere Core Miner alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-e8ddfbc4428f",
+   "link_corto": "oculandiavr.it/n/itch-it-e8ddfbc4428f",
+   "img": 3,
+   "img_v": "71730875"
+  },
+  {
+   "id": "itch-it-da566e299625",
+   "titolo": "Wally The Seal 2 gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Wally The Seal 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
+   "testo": "Puoi aggiungere Wally The Seal 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-da566e299625",
+   "link_corto": "oculandiavr.it/n/itch-it-da566e299625",
+   "img": 4,
+   "img_v": "b074935f"
+  },
+  {
+   "id": "steam-it-eb2669d4c26a",
+   "titolo": "A Space Odyssey al 77% di sconto su Steam",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Su Steam Italia il prezzo di A Space Odyssey passa da 3,29 € a 0,75 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve…",
+   "testo": "Su Steam Italia il prezzo di A Space Odyssey passa da 3,29 € a 0,75 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
+   "link": "https://oculandiavr.it/n/steam-it-eb2669d4c26a",
+   "link_corto": "oculandiavr.it/n/steam-it-eb2669d4c26a",
+   "img": 6,
+   "img_v": "1385a38f"
+  },
+  {
+   "id": "steam-it-b23be091503c",
+   "titolo": "Hallness al 75% di sconto su Steam",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Su Steam Italia il prezzo di Hallness passa da 8,15 € a 2,03 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un…",
+   "testo": "Su Steam Italia il prezzo di Hallness passa da 8,15 € a 2,03 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
+   "link": "https://oculandiavr.it/n/steam-it-b23be091503c",
+   "link_corto": "oculandiavr.it/n/steam-it-b23be091503c",
+   "img": 8,
+   "img_v": "e32fc095"
+  },
+  {
+   "id": "meta-it-6c5a0f2e26e1",
+   "titolo": "Meta Quest, altri 5 giochi a meno di metà prezzo",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Laser Evader passa da 14,99 € a 2,99 € fino al 3 gennaio. Tra le altre offerte trovi Lakeside Kubb a…",
+   "testo": "Nello store italiano di Meta Quest, Laser Evader passa da 14,99 € a 2,99 € fino al 3 gennaio. Tra le altre offerte trovi Lakeside Kubb a 0,99 €, Food Delivery Simulator a 3,99 €, CURSED NIGHT - The House a 0,99 € e Mandela Invasion VR: Alternates a 1,99 €. Con queste aggiunte le offerte attive al 24 dicembre salgono a 227. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo…",
+   "link": "https://oculandiavr.it/n/meta-it-6c5a0f2e26e1",
+   "link_corto": "oculandiavr.it/n/meta-it-6c5a0f2e26e1",
+   "img": 9,
+   "img_v": "979cd0bc"
+  },
+  {
+   "id": "meta-it-8a31f19c6178",
+   "titolo": "Meta Quest, altri 16 giochi a meno di metà prezzo",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Bloxer passa da 6,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Dark Days a 1,99 €…",
+   "testo": "Nello store italiano di Meta Quest, Bloxer passa da 6,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Dark Days a 1,99 €, X-Fighter a 3,99 €, Roll Memes a 0,99 € e Neck Braces a 2,99 €. Con queste aggiunte le offerte attive al 24 dicembre salgono a 222. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store.",
+   "link": "https://oculandiavr.it/n/meta-it-8a31f19c6178",
+   "link_corto": "oculandiavr.it/n/meta-it-8a31f19c6178",
+   "img": 10,
+   "img_v": "3a3ccc99"
+  },
+  {
    "id": "steam-it-381824e34a62",
    "titolo": "The Pirate Queen with Lucy Liu al 60% di sconto su Steam",
    "data": "24 dic",
@@ -237,90 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-4314110db589",
    "img": 1,
    "img_v": "796709fa"
-  },
-  {
-   "id": "meta-it-517e23cab7f7",
-   "titolo": "Meta Quest, altri 71 giochi a meno di metà prezzo",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, Band Space passa da 19,99 € a 1,99 € fino al 3 gennaio. Tra le altre offerte trovi Terra Alia: A…",
-   "testo": "Nello store italiano di Meta Quest, Band Space passa da 19,99 € a 1,99 € fino al 3 gennaio. Tra le altre offerte trovi Terra Alia: A Multilingual Adventure a 4,99 €, Witchblood a 4,99 €, PathCraft a 1,99 € e Daedalus a 2,99 €. Con queste aggiunte le offerte attive al 23 dicembre salgono a 206. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel…",
-   "link": "https://oculandiavr.it/n/meta-it-517e23cab7f7",
-   "link_corto": "oculandiavr.it/n/meta-it-517e23cab7f7",
-   "img": 2,
-   "img_v": "aa326fad"
-  },
-  {
-   "id": "meta-it-422f4f5389c4",
-   "titolo": "Meta Quest, 135 giochi con sconti oltre il 50%",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, Assassin’s Creed Nexus VR passa da 39,99 € a 17,99 € fino al 3 gennaio. Tra le altre offerte trovi…",
-   "testo": "Nello store italiano di Meta Quest, Assassin’s Creed Nexus VR passa da 39,99 € a 17,99 € fino al 3 gennaio. Tra le altre offerte trovi Pistol Whip a 10,99 €, Demeo a 8,99 €, Star Wars: Tales from the Galaxy's Edge a 8,99 € e Green Hell VR a 4,99 €. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store. Star Wars: Beyond…",
-   "link": "https://oculandiavr.it/n/meta-it-422f4f5389c4",
-   "link_corto": "oculandiavr.it/n/meta-it-422f4f5389c4",
-   "img": 3,
-   "img_v": "89a8382c"
-  },
-  {
-   "id": "itch-it-d945d6dec803",
-   "titolo": "161 giochi per PC gratis da tenere su itch.io",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Il 23 dicembre abbiamo aggiunto 161 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Easy as Pi alla tua raccolta…",
-   "testo": "Il 23 dicembre abbiamo aggiunto 161 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Easy as Pi alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. In Easy as Pi hai 3,14 secondi per superare ogni livello. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che…",
-   "link": "https://oculandiavr.it/n/itch-it-d945d6dec803",
-   "link_corto": "oculandiavr.it/n/itch-it-d945d6dec803",
-   "img": 6,
-   "img_v": "eaeb10f1"
-  },
-  {
-   "id": "steam-it-bff3177c35bd",
-   "titolo": "Saldi Steam, 1.050 giochi VR con sconti oltre il 50%",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Il 23 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 1050 giochi per PC con supporto VR e sconti superiori al 50%. Per…",
-   "testo": "Il 23 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 1050 giochi per PC con supporto VR e sconti superiori al 50%. Per Half-Life: Alyx lo sconto è del 75%. Il prezzo scende da 57,99 € a 14,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. La stessa scadenza vale per After the Fall a 2,99 € (−85%), Arizona Sunshine VR 2 a 7,49 € (−75%), Fallout 4 VR a 14,99 € (−75%) e SUPERHOT VR a 8,99 €…",
-   "link": "https://oculandiavr.it/n/steam-it-bff3177c35bd",
-   "link_corto": "oculandiavr.it/n/steam-it-bff3177c35bd",
-   "img": 8,
-   "img_v": "926945ce"
-  },
-  {
-   "id": "epic-fortune-seller-a298049046",
-   "titolo": "Fortune Seller gratis su Epic fino al 24 dicembre",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Su Epic Games Store puoi aggiungere Fortune Seller alla tua libreria per PC a 0 € fino alle 17:00 del 24 dicembre 2026, ora italiana…",
-   "testo": "Su Epic Games Store puoi aggiungere Fortune Seller alla tua libreria per PC a 0 € fino alle 17:00 del 24 dicembre 2026, ora italiana. Disponi le tue antichità nello spazio limitato seguendo uno stile simile al Tetris per ottimizzare ogni singolo slot. Una disposizione sbagliata dell'inventario ti costa la vita mentre cerchi di vendere le reliquie giuste ai clienti. Gestisci ogni affare con attenzione per sbloccare…",
-   "link": "https://oculandiavr.it/n/epic-fortune-seller-a298049046",
-   "link_corto": "oculandiavr.it/n/epic-fortune-seller-a298049046",
-   "img": 9,
-   "img_v": "6d666c89"
-  },
-  {
-   "id": "am-cat-vacation-e3834",
-   "titolo": "I Am Cat: Vacation porta il gatto in spiaggia e sott’acqua",
-   "data": "22 dic",
-   "cat": "Giochi",
-   "riga": "New Folder Games ha pubblicato I Am Cat: Vacation su Steam il 18 dicembre. Il gioco per PC VR costa 14,99 $ e porta al mare Granny, suo…",
-   "testo": "New Folder Games ha pubblicato I Am Cat: Vacation su Steam il 18 dicembre. Il gioco per PC VR costa 14,99 $ e porta al mare Granny, suo nipote e un gatto che nuota sorprendentemente bene. Sulla spiaggia si possono costruire castelli di sabbia e scavare alla ricerca di tesori; la descrizione su Steam lascia da scoprire gran parte di ciò che si trova sott’acqua. Questa versione è per giocatore singolo e richiede un…",
-   "link": "https://oculandiavr.it/n/am-cat-vacation-e3834",
-   "link_corto": "oculandiavr.it/n/am-cat-vacation-e3834",
-   "img": 10,
-   "img_v": "edf576d7"
-  },
-  {
-   "id": "wade-accesso-anticipato-f5658",
-   "titolo": "Wade arriva in Accesso anticipato su Steam: pesca VR tra quattro pozze",
-   "data": "22 dic",
-   "cat": "Giochi",
-   "riga": "Wade è arrivato in Accesso anticipato su Steam il 21 dicembre, giusto in tempo per un altro inverno in Québec. Con un visore si può…",
-   "testo": "Wade è arrivato in Accesso anticipato su Steam il 21 dicembre, giusto in tempo per un altro inverno in Québec. Con un visore si può pescare in quattro pozze lungo il fiume Matane e osservare i pesci sott’acqua mentre decidono se abboccare. Il gioco usa controller tracciati e richiede spazio per giocare in piedi. Per collegare Meta Quest 3 al PC da gioco, lo sviluppatore indica Air Link o un cavo Link.",
-   "link": "https://oculandiavr.it/n/wade-accesso-anticipato-f5658",
-   "link_corto": "oculandiavr.it/n/wade-accesso-anticipato-f5658",
-   "img": 4,
-   "img_v": "c7b3ef2c"
   }
  ]
 }
