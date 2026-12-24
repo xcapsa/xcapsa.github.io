@@ -1,13 +1,45 @@
 {
  "v": 1,
- "generato": "2026-12-24T16:04:25+0100",
- "aggiornato": "24 dic · 16:04",
+ "generato": "2026-12-24T21:35:32+0100",
+ "aggiornato": "24 dic · 21:35",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
+  {
+   "id": "panda-oro-villa-oculandia-20261224",
+   "titolo": "Caccia al panda d’oro: vinci 1 mese di VRChat+",
+   "quando": "gio 24 dic",
+   "giorno": "2026-12-24",
+   "ora": "",
+   "tipo": "Community",
+   "dove": "VRChat",
+   "testo": "STASERA: IL PANDA D’ORO! Una possibilità su 1.500 di pescare il panda dorato nell’UFO catcher della Villa Oculandia. Chi ci riesce vince 1 mese di VRChat+! Sala giochi al piano −1, nell’istanza di gruppo Oculandia su VRChat. 5 tentativi…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events",
+   "link_corto": "oculandiavr.it/events",
+   "img": 1,
+   "img_v": "960f6e0b"
+  },
+  {
+   "id": "oculandia-photo-challenge-capodanno-2026",
+   "titolo": "Oculandia Christmas Photo Challenge – 6 mesi di VRChat+ in palio!",
+   "quando": "gio 24 dic – 31 dic",
+   "giorno": "2026-12-24",
+   "ora": "",
+   "tipo": "Community",
+   "dove": "VRChat",
+   "testo": "BUON NATALE DA OCULANDIA! Da Ade, _Black_Diamond_, Dario77roma, Funjamin, Highdrasyl, KillDNoise, Oni, Revans117, Tony.OculandiaVrItalia, Vortex126 e zerocool, vi auguriamo una splendida Vigilia e un Natale pieno di risate, amicizia e…",
+   "in_corso": true,
+   "iscrizioni_chiuse": false,
+   "link": "https://www.instagram.com/p/DhV560ppayf/",
+   "link_corto": "instagram.com/p/DhV560ppayf",
+   "img": 3,
+   "img_v": "11aa32b1"
+  },
   {
    "id": "natale-vrchat-italia-2026-raduno",
    "titolo": "Grande raduno delle community italiane",
@@ -57,36 +89,36 @@
    "img_v": "f28f0b28"
   },
   {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261228",
-   "titolo": "Anime Night",
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20261228",
+   "titolo": "Film Night",
    "quando": "lun 28 dic – 29 dic",
    "giorno": "2026-12-28",
    "ora": "21:00",
    "tipo": "Film",
    "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
    "in_corso": false,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 10,
-   "img_v": "c709ef7b"
+   "img": 6,
+   "img_v": "fd503366"
   },
   {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270104",
-   "titolo": "Anime Night",
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270104",
+   "titolo": "Film Night",
    "quando": "lun 4 gen – 5 gen",
    "giorno": "2027-01-04",
    "ora": "21:00",
    "tipo": "Film",
    "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
    "in_corso": false,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 11,
-   "img_v": "c709ef7b"
+   "img": 10,
+   "img_v": "fd503366"
   },
   {
    "id": "harry-potter-pietra-filosofale-episodio-3-20270104",
@@ -105,20 +137,20 @@
    "img_v": "647e4f97"
   },
   {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270111",
-   "titolo": "Anime Night",
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270111",
+   "titolo": "Film Night",
    "quando": "lun 11 gen – 12 gen",
    "giorno": "2027-01-11",
    "ora": "21:00",
    "tipo": "Film",
    "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
    "in_corso": false,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 1,
-   "img_v": "c709ef7b"
+   "img": 11,
+   "img_v": "fd503366"
   },
   {
    "id": "harry-potter-pietra-filosofale-episodio-4-20270111",
@@ -137,20 +169,20 @@
    "img_v": "fa51b642"
   },
   {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270118",
-   "titolo": "Anime Night",
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270118",
+   "titolo": "Film Night",
    "quando": "lun 18 gen – 19 gen",
    "giorno": "2027-01-18",
    "ora": "21:00",
    "tipo": "Film",
    "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
    "in_corso": false,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 3,
-   "img_v": "c709ef7b"
+   "img": 12,
+   "img_v": "fd503366"
   },
   {
    "id": "harry-potter-pietra-filosofale-episodio-5-20270118",
@@ -167,41 +199,33 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
    "img": 4,
    "img_v": "f9adbea4"
-  },
-  {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270125",
-   "titolo": "Anime Night",
-   "quando": "lun 25 gen – 26 gen",
-   "giorno": "2027-01-25",
-   "ora": "21:00",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/events?tipo=film",
-   "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 6,
-   "img_v": "c709ef7b"
-  },
-  {
-   "id": "harry-potter-pietra-filosofale-episodio-6-20270125",
-   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 6",
-   "quando": "lun 25 gen · 22:00",
-   "giorno": "2027-01-25",
-   "ora": "22:00",
-   "tipo": "Community",
-   "dove": "VRChat e Bigscreen · dettagli in arrivo",
-   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-6",
-   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-6",
-   "img": 12,
-   "img_v": "1b9e17c5"
   }
  ],
  "news": [
+  {
+   "id": "steam-it-9786b0d78081",
+   "titolo": "Saldi Steam, 2 giochi VR con sconti oltre il 50%",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Il 24 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 2 giochi per PC con supporto VR e sconti superiori al 50%. Per…",
+   "testo": "Il 24 dicembre abbiamo aggiunto all’elenco delle offerte su Steam Italia 2 giochi per PC con supporto VR e sconti superiori al 50%. Per Crumbling lo sconto è del 75%. Il prezzo scende da 19,99 € a 4,99 € fino al 4 gennaio 2027 alle 19:00, ora italiana. La stessa scadenza vale per Ziggy's Cosmic Adventures a 5,84 € (−70%). L’elenco completo comprende anche le offerte già segnalate e si aggiorna durante i saldi.",
+   "link": "https://oculandiavr.it/n/steam-it-9786b0d78081",
+   "link_corto": "oculandiavr.it/n/steam-it-9786b0d78081",
+   "img": 4,
+   "img_v": "55d0d1b1"
+  },
+  {
+   "id": "itch-it-ab3f48486189",
+   "titolo": "Card Roulette gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Card Roulette alla tua raccolta gratuitamente fino al 3 gennaio alle 17:00, ora italiana. Per conservare il gioco, accedi…",
+   "testo": "Puoi aggiungere Card Roulette alla tua raccolta gratuitamente fino al 3 gennaio alle 17:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-ab3f48486189",
+   "link_corto": "oculandiavr.it/n/itch-it-ab3f48486189",
+   "img": 6,
+   "img_v": "d9877a65"
+  },
   {
    "id": "itch-it-dda036fd004d",
    "titolo": "3 giochi per PC gratis da tenere su itch.io",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-e8ddfbc4428f",
    "img": 3,
    "img_v": "71730875"
-  },
-  {
-   "id": "itch-it-da566e299625",
-   "titolo": "Wally The Seal 2 gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Wally The Seal 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
-   "testo": "Puoi aggiungere Wally The Seal 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-da566e299625",
-   "link_corto": "oculandiavr.it/n/itch-it-da566e299625",
-   "img": 4,
-   "img_v": "b074935f"
-  },
-  {
-   "id": "steam-it-eb2669d4c26a",
-   "titolo": "A Space Odyssey al 77% di sconto su Steam",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Su Steam Italia il prezzo di A Space Odyssey passa da 3,29 € a 0,75 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve…",
-   "testo": "Su Steam Italia il prezzo di A Space Odyssey passa da 3,29 € a 0,75 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
-   "link": "https://oculandiavr.it/n/steam-it-eb2669d4c26a",
-   "link_corto": "oculandiavr.it/n/steam-it-eb2669d4c26a",
-   "img": 6,
-   "img_v": "1385a38f"
   }
  ]
 }
