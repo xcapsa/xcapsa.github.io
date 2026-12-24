@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-24T08:19:19+0100",
- "aggiornato": "24 dic · 08:19",
+ "generato": "2026-12-24T16:04:25+0100",
+ "aggiornato": "24 dic · 16:04",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,78 @@
  ],
  "news": [
   {
+   "id": "itch-it-dda036fd004d",
+   "titolo": "3 giochi per PC gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Il 24 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Am I Dreaming ? alla tua raccolta…",
+   "testo": "Il 24 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Am I Dreaming ? alla tua raccolta gratuitamente fino al 3 gennaio alle 21:42, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-dda036fd004d",
+   "link_corto": "oculandiavr.it/n/itch-it-dda036fd004d",
+   "img": 1,
+   "img_v": "fab1c108"
+  },
+  {
+   "id": "itch-it-95d24cd0152c",
+   "titolo": "3D Car Coin Hunt gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere 3D Car Coin Hunt alla tua raccolta gratuitamente fino al 10 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
+   "testo": "Puoi aggiungere 3D Car Coin Hunt alla tua raccolta gratuitamente fino al 10 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-95d24cd0152c",
+   "link_corto": "oculandiavr.it/n/itch-it-95d24cd0152c",
+   "img": 5,
+   "img_v": "447832e2"
+  },
+  {
+   "id": "itch-it-48c78c5a1a67",
+   "titolo": "2 giochi per PC gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Il 24 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Happy Pixel alla tua raccolta…",
+   "testo": "Il 24 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Happy Pixel alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-48c78c5a1a67",
+   "link_corto": "oculandiavr.it/n/itch-it-48c78c5a1a67",
+   "img": 7,
+   "img_v": "5fc482af"
+  },
+  {
+   "id": "itch-it-693758ec959f",
+   "titolo": "SERPENT_OVERDRIVE.EXE gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere SERPENT_OVERDRIVE.EXE alla tua raccolta gratuitamente fino al 26 dicembre alle 16:59, ora italiana. Per conservare il…",
+   "testo": "Puoi aggiungere SERPENT_OVERDRIVE.EXE alla tua raccolta gratuitamente fino al 26 dicembre alle 16:59, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-693758ec959f",
+   "link_corto": "oculandiavr.it/n/itch-it-693758ec959f",
+   "img": 8,
+   "img_v": "f6970888"
+  },
+  {
+   "id": "real-vr-fishing-98cc8",
+   "titolo": "Real VR Fishing: progressi e DLC acquistati passeranno al rifacimento previsto nel 2027",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Gli sviluppatori dicono che i progressi attuali e tutti i DLC acquistati saranno mantenuti. Devs United Games prevede di aprire una beta…",
+   "testo": "Gli sviluppatori dicono che i progressi attuali e tutti i DLC acquistati saranno mantenuti. Devs United Games prevede di aprire una beta pubblica all’inizio del 2027 per provare le modifiche. L’aggiornamento più ampio è previsto nella prima metà del 2027. Con il rifacimento, lo studio vuole permettere a più persone di giocare insieme, ma non ha ancora specificato la dimensione dei nuovi gruppi.",
+   "link": "https://oculandiavr.it/n/real-vr-fishing-98cc8",
+   "link_corto": "oculandiavr.it/n/real-vr-fishing-98cc8",
+   "img": 9,
+   "img_v": "e4dbcc57"
+  },
+  {
+   "id": "streets-of-miami-0b8c0",
+   "titolo": "Streets of Miami: i nemici possono afferrarti il polso e continuare a combattere",
+   "data": "24 dic",
+   "cat": "Software",
+   "riga": "La configurazione supportata prevede un visore Meta Quest con controller Touch tracciati, un PC Windows da gioco e Virtual Desktop…",
+   "testo": "La configurazione supportata prevede un visore Meta Quest con controller Touch tracciati, un PC Windows da gioco e Virtual Desktop. SteamVR deve essere impostato come runtime OpenXR attivo.",
+   "link": "https://oculandiavr.it/n/streets-of-miami-0b8c0",
+   "link_corto": "oculandiavr.it/n/streets-of-miami-0b8c0",
+   "img": 10,
+   "img_v": "50f15658"
+  },
+  {
    "id": "itch-it-57166692b884",
    "titolo": "Holdnaught gratis da tenere su itch.io",
    "data": "24 dic",
@@ -249,78 +321,6 @@
    "link_corto": "oculandiavr.it/n/steam-it-eb2669d4c26a",
    "img": 6,
    "img_v": "1385a38f"
-  },
-  {
-   "id": "steam-it-b23be091503c",
-   "titolo": "Hallness al 75% di sconto su Steam",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Su Steam Italia il prezzo di Hallness passa da 8,15 € a 2,03 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un…",
-   "testo": "Su Steam Italia il prezzo di Hallness passa da 8,15 € a 2,03 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
-   "link": "https://oculandiavr.it/n/steam-it-b23be091503c",
-   "link_corto": "oculandiavr.it/n/steam-it-b23be091503c",
-   "img": 8,
-   "img_v": "e32fc095"
-  },
-  {
-   "id": "meta-it-6c5a0f2e26e1",
-   "titolo": "Meta Quest, altri 5 giochi a meno di metà prezzo",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, Laser Evader passa da 14,99 € a 2,99 € fino al 3 gennaio. Tra le altre offerte trovi Lakeside Kubb a…",
-   "testo": "Nello store italiano di Meta Quest, Laser Evader passa da 14,99 € a 2,99 € fino al 3 gennaio. Tra le altre offerte trovi Lakeside Kubb a 0,99 €, Food Delivery Simulator a 3,99 €, CURSED NIGHT - The House a 0,99 € e Mandela Invasion VR: Alternates a 1,99 €. Con queste aggiunte le offerte attive al 24 dicembre salgono a 227. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo…",
-   "link": "https://oculandiavr.it/n/meta-it-6c5a0f2e26e1",
-   "link_corto": "oculandiavr.it/n/meta-it-6c5a0f2e26e1",
-   "img": 9,
-   "img_v": "979cd0bc"
-  },
-  {
-   "id": "meta-it-8a31f19c6178",
-   "titolo": "Meta Quest, altri 16 giochi a meno di metà prezzo",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, Bloxer passa da 6,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Dark Days a 1,99 €…",
-   "testo": "Nello store italiano di Meta Quest, Bloxer passa da 6,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Dark Days a 1,99 €, X-Fighter a 3,99 €, Roll Memes a 0,99 € e Neck Braces a 2,99 €. Con queste aggiunte le offerte attive al 24 dicembre salgono a 222. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store.",
-   "link": "https://oculandiavr.it/n/meta-it-8a31f19c6178",
-   "link_corto": "oculandiavr.it/n/meta-it-8a31f19c6178",
-   "img": 10,
-   "img_v": "3a3ccc99"
-  },
-  {
-   "id": "steam-it-381824e34a62",
-   "titolo": "The Pirate Queen with Lucy Liu al 60% di sconto su Steam",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Su Steam Italia il prezzo di The Pirate Queen with Lucy Liu passa da 13,99 € a 5,59 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per…",
-   "testo": "Su Steam Italia il prezzo di The Pirate Queen with Lucy Liu passa da 13,99 € a 5,59 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
-   "link": "https://oculandiavr.it/n/steam-it-381824e34a62",
-   "link_corto": "oculandiavr.it/n/steam-it-381824e34a62",
-   "img": 5,
-   "img_v": "d63aac95"
-  },
-  {
-   "id": "itch-it-85f59a7eff84",
-   "titolo": "Arenaline gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Arenaline alla tua raccolta gratuitamente fino al 4 gennaio alle 00:00, ora italiana. Per conservare il gioco, accedi a…",
-   "testo": "Puoi aggiungere Arenaline alla tua raccolta gratuitamente fino al 4 gennaio alle 00:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-85f59a7eff84",
-   "link_corto": "oculandiavr.it/n/itch-it-85f59a7eff84",
-   "img": 7,
-   "img_v": "f47cca0e"
-  },
-  {
-   "id": "itch-it-4314110db589",
-   "titolo": "3 giochi per PC gratis da tenere su itch.io",
-   "data": "23 dic",
-   "cat": "Giochi",
-   "riga": "Il 23 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Rewild alla tua raccolta…",
-   "testo": "Il 23 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Rewild alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-4314110db589",
-   "link_corto": "oculandiavr.it/n/itch-it-4314110db589",
-   "img": 1,
-   "img_v": "796709fa"
   }
  ]
 }
