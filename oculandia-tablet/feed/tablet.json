@@ -1,45 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-23T21:35:22+0100",
- "aggiornato": "23 dic · 21:35",
+ "generato": "2026-12-24T01:46:16+0100",
+ "aggiornato": "24 dic · 01:46",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "natale-vrchat-italia-2026-tombola",
-   "titolo": "Quiz & Tombola",
-   "quando": "mer 23 dic – 24 dic",
-   "giorno": "2026-12-23",
-   "ora": "22:00",
-   "tipo": "Community",
-   "dove": "VRChat",
-   "testo": "Quiz di Natale e tombola con Nightfall Circle. Organizza: Nightfall Circle. Evento esterno su VRChat: per entrare, consulta gli organizzatori. Nessuna prenotazione Oculandia.",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/natale-vrchat-italia-2026#tombola",
-   "link_corto": "oculandiavr.it/natale-vrchat-italia-2026#tombola",
-   "img": 6,
-   "img_v": "571a7859"
-  },
-  {
-   "id": "gatto-oro-villa-oculandia-20261223",
-   "titolo": "Pesca il gatto d’oro e vinci VRChat+",
-   "quando": "mer 23 dic",
-   "giorno": "2026-12-23",
-   "ora": "",
-   "tipo": "Community",
-   "dove": "VRChat",
-   "testo": "Stasera torna la caccia al tesoro nella Villa Oculandia! Pesca il gatto d’oro e vinci un mese di VRChat+. Solo nell’istanza di gruppo Oculandia; mostra il pupazzo a uno staffer presente in stanza. Cinque tentativi ogni cinque minuti. Gli…",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/events",
-   "link_corto": "oculandiavr.it/events",
-   "img": 12,
-   "img_v": "8348a17a"
-  },
   {
    "id": "natale-vrchat-italia-2026-raduno",
    "titolo": "Grande raduno delle community italiane",
@@ -199,9 +167,65 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
    "img": 4,
    "img_v": "f9adbea4"
+  },
+  {
+   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20270125",
+   "titolo": "Anime Night",
+   "quando": "lun 25 gen – 26 gen",
+   "giorno": "2027-01-25",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 6,
+   "img_v": "c709ef7b"
+  },
+  {
+   "id": "harry-potter-pietra-filosofale-episodio-6-20270125",
+   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 6",
+   "quando": "lun 25 gen · 22:00",
+   "giorno": "2027-01-25",
+   "ora": "22:00",
+   "tipo": "Community",
+   "dove": "VRChat e Bigscreen · dettagli in arrivo",
+   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-6",
+   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-6",
+   "img": 12,
+   "img_v": "1b9e17c5"
   }
  ],
  "news": [
+  {
+   "id": "steam-it-381824e34a62",
+   "titolo": "The Pirate Queen with Lucy Liu al 60% di sconto su Steam",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Su Steam Italia il prezzo di The Pirate Queen with Lucy Liu passa da 13,99 € a 5,59 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per…",
+   "testo": "Su Steam Italia il prezzo di The Pirate Queen with Lucy Liu passa da 13,99 € a 5,59 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
+   "link": "https://oculandiavr.it/n/steam-it-381824e34a62",
+   "link_corto": "oculandiavr.it/n/steam-it-381824e34a62",
+   "img": 5,
+   "img_v": "d63aac95"
+  },
+  {
+   "id": "itch-it-85f59a7eff84",
+   "titolo": "Arenaline gratis da tenere su itch.io",
+   "data": "24 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Arenaline alla tua raccolta gratuitamente fino al 4 gennaio alle 00:00, ora italiana. Per conservare il gioco, accedi a…",
+   "testo": "Puoi aggiungere Arenaline alla tua raccolta gratuitamente fino al 4 gennaio alle 00:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-85f59a7eff84",
+   "link_corto": "oculandiavr.it/n/itch-it-85f59a7eff84",
+   "img": 7,
+   "img_v": "f47cca0e"
+  },
   {
    "id": "itch-it-4314110db589",
    "titolo": "3 giochi per PC gratis da tenere su itch.io",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/wade-accesso-anticipato-f5658",
    "img": 4,
    "img_v": "c7b3ef2c"
-  },
-  {
-   "id": "pavlov-update-35-67da6",
-   "titolo": "Pavlov: con Update 35 puoi controllare un bot dopo essere stato eliminato",
-   "data": "22 dic",
-   "cat": "Software",
-   "riga": "In Search and Destroy, se un bot è ancora in gioco, dopo essere stato eliminato puoi prenderne il controllo e tornare subito allo…",
-   "testo": "In Search and Destroy, se un bot è ancora in gioco, dopo essere stato eliminato puoi prenderne il controllo e tornare subito allo sparatutto VR. Con Update 35, anche i bot hanno imparato a ricaricare le armi. Puoi controllare un personaggio già presente sulla mappa. Se nella partita sono tutti umani, non c’è nessun bot da controllare. Le note riguardano la versione PC VR. L’annuncio non chiarisce quali modifiche…",
-   "link": "https://oculandiavr.it/n/pavlov-update-35-67da6",
-   "link_corto": "oculandiavr.it/n/pavlov-update-35-67da6",
-   "img": 5,
-   "img_v": "8814a54f"
-  },
-  {
-   "id": "the-vanishing-edge-6d23c",
-   "titolo": "The Vanishing Edge porta su Apple Vision Pro un’esperienza immersiva sull’Artico",
-   "data": "19 dic",
-   "cat": "Hardware",
-   "riga": "Con The Vanishing Edge si può accompagnare Bill Weir, Chief Climate Correspondent di CNN, in una spedizione da Svalbard, in Norvegia, fino…",
-   "testo": "Con The Vanishing Edge si può accompagnare Bill Weir, Chief Climate Correspondent di CNN, in una spedizione da Svalbard, in Norvegia, fino al margine della banchisa artica. The Vanishing Edge è un’esperienza Immersive Video di 27 minuti, disponibile gratis nell’app Apple TV per Apple Vision Pro. L’autore racconta che, durante l’esperienza, che dura quasi trenta minuti, gli altri partecipanti non si accorgono della…",
-   "link": "https://oculandiavr.it/n/the-vanishing-edge-6d23c",
-   "link_corto": "oculandiavr.it/n/the-vanishing-edge-6d23c",
-   "img": 7,
-   "img_v": "49a153dd"
   }
  ]
 }
