@@ -1,29 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-24T21:35:32+0100",
- "aggiornato": "24 dic · 21:35",
+ "generato": "2026-12-25T01:41:56+0100",
+ "aggiornato": "25 dic · 01:41",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "panda-oro-villa-oculandia-20261224",
-   "titolo": "Caccia al panda d’oro: vinci 1 mese di VRChat+",
-   "quando": "gio 24 dic",
-   "giorno": "2026-12-24",
-   "ora": "",
-   "tipo": "Community",
-   "dove": "VRChat",
-   "testo": "STASERA: IL PANDA D’ORO! Una possibilità su 1.500 di pescare il panda dorato nell’UFO catcher della Villa Oculandia. Chi ci riesce vince 1 mese di VRChat+! Sala giochi al piano −1, nell’istanza di gruppo Oculandia su VRChat. 5 tentativi…",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/events",
-   "link_corto": "oculandiavr.it/events",
-   "img": 1,
-   "img_v": "960f6e0b"
-  },
   {
    "id": "oculandia-photo-challenge-capodanno-2026",
    "titolo": "Oculandia Christmas Photo Challenge – 6 mesi di VRChat+ in palio!",
@@ -49,7 +33,7 @@
    "tipo": "Community",
    "dove": "VRChat",
    "testo": "Dopo il cenone le community italiane si ritrovano per l’appuntamento finale. Organizza: Le community partecipanti. Evento esterno su VRChat: per entrare, consulta gli organizzatori. Nessuna prenotazione Oculandia.",
-   "in_corso": false,
+   "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/natale-vrchat-italia-2026#raduno",
    "link_corto": "oculandiavr.it/natale-vrchat-italia-2026#raduno",
@@ -199,9 +183,37 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-5",
    "img": 4,
    "img_v": "f9adbea4"
+  },
+  {
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270125",
+   "titolo": "Film Night",
+   "quando": "lun 25 gen – 26 gen",
+   "giorno": "2027-01-25",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 1,
+   "img_v": "fd503366"
   }
  ],
  "news": [
+  {
+   "id": "meta-it-fd56cb312f3e",
+   "titolo": "Meta Quest, altri 12 giochi a meno di metà prezzo",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Scary! passa da 3,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Shark Game a 3,99 €…",
+   "testo": "Nello store italiano di Meta Quest, Scary! passa da 3,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Shark Game a 3,99 €, TableQuest a 1,99 €, Chaotic Dojo a 1,99 € e Super Gun Golf a 3,99 €. Con queste aggiunte le offerte attive al 25 dicembre salgono a 226. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store.",
+   "link": "https://oculandiavr.it/n/meta-it-fd56cb312f3e",
+   "link_corto": "oculandiavr.it/n/meta-it-fd56cb312f3e",
+   "img": 3,
+   "img_v": "b3d3da53"
+  },
   {
    "id": "steam-it-9786b0d78081",
    "titolo": "Saldi Steam, 2 giochi VR con sconti oltre il 50%",
@@ -309,18 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-57166692b884",
    "img": 2,
    "img_v": "60f0e613"
-  },
-  {
-   "id": "itch-it-e8ddfbc4428f",
-   "titolo": "Core Miner gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Core Miner alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a…",
-   "testo": "Puoi aggiungere Core Miner alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-e8ddfbc4428f",
-   "link_corto": "oculandiavr.it/n/itch-it-e8ddfbc4428f",
-   "img": 3,
-   "img_v": "71730875"
   }
  ]
 }
