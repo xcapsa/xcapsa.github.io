@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-25T08:35:48+0100",
- "aggiornato": "25 dic · 08:35",
+ "generato": "2026-12-25T16:09:55+0100",
+ "aggiornato": "25 dic · 16:09",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -10,19 +10,19 @@
  "eventi": [
   {
    "id": "oculandia-photo-challenge-capodanno-2026",
-   "titolo": "Oculandia Christmas Photo Challenge – 6 mesi di VRChat+ in palio!",
+   "titolo": "CONTEST FOTOGRAFICO OCULANDIA: vinci 6 mesi di VRChat+!",
    "quando": "gio 24 dic – 31 dic",
    "giorno": "2026-12-24",
    "ora": "",
    "tipo": "Community",
    "dove": "VRChat",
-   "testo": "BUON NATALE DA OCULANDIA! Da Ade, _Black_Diamond_, Dario77roma, Funjamin, Highdrasyl, KillDNoise, Oni, Revans117, Tony.OculandiaVrItalia, Vortex126 e zerocool, vi auguriamo una splendida Vigilia e un Natale pieno di risate, amicizia e…",
+   "testo": "CONTEST FOTOGRAFICO OCULANDIA: VINCI VRChat+! Non è solo un post di auguri: ci sono 6 mesi di VRChat+ in palio! 1 posto: 3 mesi 2 posto: 2 mesi 3 posto: 1 mese Puoi tenere il premio per te o regalarlo ai tuoi amici. COME PARTECIPARE (è…",
    "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://www.instagram.com/p/DhV560ppayf/",
    "link_corto": "instagram.com/p/DhV560ppayf",
    "img": 3,
-   "img_v": "11aa32b1"
+   "img_v": "0cc1c387"
   },
   {
    "id": "harry-potter-pietra-filosofale-episodio-1-20261225",
@@ -203,6 +203,54 @@
  ],
  "news": [
   {
+   "id": "itch-it-ff12e358899f",
+   "titolo": "Specter Snake gratis da tenere su itch.io",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Specter Snake alla tua raccolta gratuitamente fino al 8 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi…",
+   "testo": "Puoi aggiungere Specter Snake alla tua raccolta gratuitamente fino al 8 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-ff12e358899f",
+   "link_corto": "oculandiavr.it/n/itch-it-ff12e358899f",
+   "img": 2,
+   "img_v": "0d0002cb"
+  },
+  {
+   "id": "meta-it-a8bdb913b294",
+   "titolo": "Meta Quest, altri 4 giochi a meno di metà prezzo",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Descending passa da 9,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Rock and Roots a…",
+   "testo": "Nello store italiano di Meta Quest, Descending passa da 9,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Rock and Roots a 6,99 €, Destroy Kitchen a 3,99 € e Bus Parking VR : Bus Simulator a 3,99 €. Con queste aggiunte le offerte attive al 25 dicembre salgono a 230. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato…",
+   "link": "https://oculandiavr.it/n/meta-it-a8bdb913b294",
+   "link_corto": "oculandiavr.it/n/meta-it-a8bdb913b294",
+   "img": 8,
+   "img_v": "2552037b"
+  },
+  {
+   "id": "lonely-house-xr-7d5cf",
+   "titolo": "Lonely House XR: esplora gratis in VR la casa di Mamma, ho perso l’aereo",
+   "data": "25 dic",
+   "cat": "Mercato",
+   "riga": "Lo sviluppatore Andrii Hulenko ha condiviso Lonely House XR, una ricreazione gratuita realizzata dai fan della casa della famiglia…",
+   "testo": "Lo sviluppatore Andrii Hulenko ha condiviso Lonely House XR, una ricreazione gratuita realizzata dai fan della casa della famiglia McCallister. Con WebXR basta aprire la pagina in un browser su un visore compatibile e selezionare l’ingresso in VR. Non serve scaricare un’app né usare PCVR. Hulenko ha detto che ci sono quindici minigiochi e una caccia fotografica con una ricompensa finale.",
+   "link": "https://oculandiavr.it/n/lonely-house-xr-7d5cf",
+   "link_corto": "oculandiavr.it/n/lonely-house-xr-7d5cf",
+   "img": 9,
+   "img_v": "7ef35035"
+  },
+  {
+   "id": "itch-it-5d0bb99edc1e",
+   "titolo": "2 giochi per PC gratis da tenere su itch.io",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Il 25 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Unlocking alla tua raccolta…",
+   "testo": "Il 25 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Unlocking alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-5d0bb99edc1e",
+   "link_corto": "oculandiavr.it/n/itch-it-5d0bb99edc1e",
+   "img": 10,
+   "img_v": "976806af"
+  },
+  {
    "id": "meta-it-fd56cb312f3e",
    "titolo": "Meta Quest, altri 12 giochi a meno di metà prezzo",
    "data": "25 dic",
@@ -273,54 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-48c78c5a1a67",
    "img": 7,
    "img_v": "5fc482af"
-  },
-  {
-   "id": "itch-it-693758ec959f",
-   "titolo": "SERPENT_OVERDRIVE.EXE gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere SERPENT_OVERDRIVE.EXE alla tua raccolta gratuitamente fino al 26 dicembre alle 16:59, ora italiana. Per conservare il…",
-   "testo": "Puoi aggiungere SERPENT_OVERDRIVE.EXE alla tua raccolta gratuitamente fino al 26 dicembre alle 16:59, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-693758ec959f",
-   "link_corto": "oculandiavr.it/n/itch-it-693758ec959f",
-   "img": 8,
-   "img_v": "f6970888"
-  },
-  {
-   "id": "real-vr-fishing-98cc8",
-   "titolo": "Real VR Fishing: progressi e DLC acquistati passeranno al rifacimento previsto nel 2027",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Gli sviluppatori dicono che i progressi attuali e tutti i DLC acquistati saranno mantenuti. Devs United Games prevede di aprire una beta…",
-   "testo": "Gli sviluppatori dicono che i progressi attuali e tutti i DLC acquistati saranno mantenuti. Devs United Games prevede di aprire una beta pubblica all’inizio del 2027 per provare le modifiche. L’aggiornamento più ampio è previsto nella prima metà del 2027. Con il rifacimento, lo studio vuole permettere a più persone di giocare insieme, ma non ha ancora specificato la dimensione dei nuovi gruppi.",
-   "link": "https://oculandiavr.it/n/real-vr-fishing-98cc8",
-   "link_corto": "oculandiavr.it/n/real-vr-fishing-98cc8",
-   "img": 9,
-   "img_v": "e4dbcc57"
-  },
-  {
-   "id": "streets-of-miami-0b8c0",
-   "titolo": "Streets of Miami: i nemici possono afferrarti il polso e continuare a combattere",
-   "data": "24 dic",
-   "cat": "Software",
-   "riga": "La configurazione supportata prevede un visore Meta Quest con controller Touch tracciati, un PC Windows da gioco e Virtual Desktop…",
-   "testo": "La configurazione supportata prevede un visore Meta Quest con controller Touch tracciati, un PC Windows da gioco e Virtual Desktop. SteamVR deve essere impostato come runtime OpenXR attivo.",
-   "link": "https://oculandiavr.it/n/streets-of-miami-0b8c0",
-   "link_corto": "oculandiavr.it/n/streets-of-miami-0b8c0",
-   "img": 10,
-   "img_v": "50f15658"
-  },
-  {
-   "id": "itch-it-57166692b884",
-   "titolo": "Holdnaught gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Holdnaught alla tua raccolta gratuitamente fino al 30 dicembre alle 06:59, ora italiana. Per conservare il gioco, accedi a…",
-   "testo": "Puoi aggiungere Holdnaught alla tua raccolta gratuitamente fino al 30 dicembre alle 06:59, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-57166692b884",
-   "link_corto": "oculandiavr.it/n/itch-it-57166692b884",
-   "img": 2,
-   "img_v": "60f0e613"
   }
  ]
 }
