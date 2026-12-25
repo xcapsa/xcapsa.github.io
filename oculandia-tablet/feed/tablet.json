@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-25T16:09:55+0100",
- "aggiornato": "25 dic · 16:09",
+ "generato": "2026-12-25T21:49:05+0100",
+ "aggiornato": "25 dic · 21:49",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "steam-it-6c46e86689cc",
+   "titolo": "Synth Riders al 70% di sconto su Steam",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Su Steam Italia il prezzo di Synth Riders passa da 24,99 € a 7,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un…",
+   "testo": "Su Steam Italia il prezzo di Synth Riders passa da 24,99 € a 7,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
+   "link": "https://oculandiavr.it/n/steam-it-6c46e86689cc",
+   "link_corto": "oculandiavr.it/n/steam-it-6c46e86689cc",
+   "img": 5,
+   "img_v": "12e87506"
+  },
+  {
+   "id": "epic-deathloop-abc9b8e3fb",
+   "titolo": "DEATHLOOP gratis su Epic fino al 26 dicembre",
+   "data": "25 dic",
+   "cat": "Giochi",
+   "riga": "Su Epic Games Store puoi aggiungere DEATHLOOP alla tua libreria per PC a 0 € fino alle 17:00 del 26 dicembre 2026, ora italiana. Spara ai…",
+   "testo": "Su Epic Games Store puoi aggiungere DEATHLOOP alla tua libreria per PC a 0 € fino alle 17:00 del 26 dicembre 2026, ora italiana. Spara ai tuoi rivali per interrompere il misterioso loop temporale sull'isola di Blackreef. Vivi lo stesso giorno in eterno nei panni di Colt per cercare di uscire da questa prigionia. La tua azione diretta contro gli altri assassini cambia il corso della partita in questo sparatutto in…",
+   "link": "https://oculandiavr.it/n/epic-deathloop-abc9b8e3fb",
+   "link_corto": "oculandiavr.it/n/epic-deathloop-abc9b8e3fb",
+   "img": 7,
+   "img_v": "3a0ff5c0"
+  },
+  {
    "id": "itch-it-ff12e358899f",
    "titolo": "Specter Snake gratis da tenere su itch.io",
    "data": "25 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-dda036fd004d",
    "img": 1,
    "img_v": "fab1c108"
-  },
-  {
-   "id": "itch-it-95d24cd0152c",
-   "titolo": "3D Car Coin Hunt gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere 3D Car Coin Hunt alla tua raccolta gratuitamente fino al 10 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
-   "testo": "Puoi aggiungere 3D Car Coin Hunt alla tua raccolta gratuitamente fino al 10 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-95d24cd0152c",
-   "link_corto": "oculandiavr.it/n/itch-it-95d24cd0152c",
-   "img": 5,
-   "img_v": "447832e2"
-  },
-  {
-   "id": "itch-it-48c78c5a1a67",
-   "titolo": "2 giochi per PC gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Il 24 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Happy Pixel alla tua raccolta…",
-   "testo": "Il 24 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Happy Pixel alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-48c78c5a1a67",
-   "link_corto": "oculandiavr.it/n/itch-it-48c78c5a1a67",
-   "img": 7,
-   "img_v": "5fc482af"
   }
  ]
 }
