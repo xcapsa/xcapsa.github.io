@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-26T20:04:22+0100",
- "aggiornato": "26 dic · 20:04",
+ "generato": "2026-12-26T23:44:33+0100",
+ "aggiornato": "26 dic · 23:44",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -33,7 +33,7 @@
    "tipo": "Community",
    "dove": "VRChat e Bigscreen · dettagli in arrivo",
    "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
-   "in_corso": false,
+   "in_corso": true,
    "iscrizioni_chiuse": false,
    "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-2",
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-2",
