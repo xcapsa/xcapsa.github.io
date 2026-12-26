@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-26T08:11:25+0100",
- "aggiornato": "26 dic · 08:11",
+ "generato": "2026-12-26T15:25:19+0100",
+ "aggiornato": "26 dic · 15:25",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,42 @@
  ],
  "news": [
   {
+   "id": "itch-it-f953b10fb43a",
+   "titolo": "Legend of Kiara Dragon revival gratis da tenere su itch.io",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Legend of Kiara Dragon revival alla tua raccolta gratuitamente fino al 31 dicembre alle 06:12, ora italiana. Per…",
+   "testo": "Puoi aggiungere Legend of Kiara Dragon revival alla tua raccolta gratuitamente fino al 31 dicembre alle 06:12, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-f953b10fb43a",
+   "link_corto": "oculandiavr.it/n/itch-it-f953b10fb43a",
+   "img": 2,
+   "img_v": "73db08a2"
+  },
+  {
+   "id": "itch-it-6fd04f9ea805",
+   "titolo": "2 giochi per PC gratis da tenere su itch.io",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Maqlob alla tua raccolta…",
+   "testo": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Maqlob alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-6fd04f9ea805",
+   "link_corto": "oculandiavr.it/n/itch-it-6fd04f9ea805",
+   "img": 8,
+   "img_v": "0007053e"
+  },
+  {
+   "id": "unstruck-corregge-vr-3c773",
+   "titolo": "UnsTruck corregge la VR con la patch 0.199.14",
+   "data": "26 dic",
+   "cat": "Hardware",
+   "riga": "WIMI afferma che la versione 0.199.14 risolve il problema della schermata grigia e che la correzione è stata testata su Quest 3S tramite…",
+   "testo": "WIMI afferma che la versione 0.199.14 risolve il problema della schermata grigia e che la correzione è stata testata su Quest 3S tramite SteamVR. Secondo lo studio, un aggiornamento del motore aveva compromesso la VR poco prima dell’ingresso del gioco in Accesso anticipato, il 16 dicembre. I requisiti PC indicano un visore con runtime OpenXR, per esempio SteamVR. Il gioco traccia la posizione della testa per…",
+   "link": "https://oculandiavr.it/n/unstruck-corregge-vr-3c773",
+   "link_corto": "oculandiavr.it/n/unstruck-corregge-vr-3c773",
+   "img": 9,
+   "img_v": "43d5075d"
+  },
+  {
    "id": "itch-it-9193843efb35",
    "titolo": "Santa's Naughty List gratis da tenere su itch.io",
    "data": "26 dic",
@@ -285,42 +321,6 @@
    "link_corto": "oculandiavr.it/n/epic-deathloop-abc9b8e3fb",
    "img": 7,
    "img_v": "3a0ff5c0"
-  },
-  {
-   "id": "itch-it-ff12e358899f",
-   "titolo": "Specter Snake gratis da tenere su itch.io",
-   "data": "25 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Specter Snake alla tua raccolta gratuitamente fino al 8 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi…",
-   "testo": "Puoi aggiungere Specter Snake alla tua raccolta gratuitamente fino al 8 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-ff12e358899f",
-   "link_corto": "oculandiavr.it/n/itch-it-ff12e358899f",
-   "img": 2,
-   "img_v": "0d0002cb"
-  },
-  {
-   "id": "meta-it-a8bdb913b294",
-   "titolo": "Meta Quest, altri 4 giochi a meno di metà prezzo",
-   "data": "25 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, Descending passa da 9,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Rock and Roots a…",
-   "testo": "Nello store italiano di Meta Quest, Descending passa da 9,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Rock and Roots a 6,99 €, Destroy Kitchen a 3,99 € e Bus Parking VR : Bus Simulator a 3,99 €. Con queste aggiunte le offerte attive al 25 dicembre salgono a 230. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato…",
-   "link": "https://oculandiavr.it/n/meta-it-a8bdb913b294",
-   "link_corto": "oculandiavr.it/n/meta-it-a8bdb913b294",
-   "img": 8,
-   "img_v": "2552037b"
-  },
-  {
-   "id": "lonely-house-xr-7d5cf",
-   "titolo": "Lonely House XR: esplora gratis in VR la casa di Mamma, ho perso l’aereo",
-   "data": "25 dic",
-   "cat": "Mercato",
-   "riga": "Lo sviluppatore Andrii Hulenko ha condiviso Lonely House XR, una ricreazione gratuita realizzata dai fan della casa della famiglia…",
-   "testo": "Lo sviluppatore Andrii Hulenko ha condiviso Lonely House XR, una ricreazione gratuita realizzata dai fan della casa della famiglia McCallister. Con WebXR basta aprire la pagina in un browser su un visore compatibile e selezionare l’ingresso in VR. Non serve scaricare un’app né usare PCVR. Hulenko ha detto che ci sono quindici minigiochi e una caccia fotografica con una ricompensa finale.",
-   "link": "https://oculandiavr.it/n/lonely-house-xr-7d5cf",
-   "link_corto": "oculandiavr.it/n/lonely-house-xr-7d5cf",
-   "img": 9,
-   "img_v": "7ef35035"
   }
  ]
 }
