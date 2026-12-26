@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-25T21:49:05+0100",
- "aggiornato": "25 dic · 21:49",
+ "generato": "2026-12-26T02:03:29+0100",
+ "aggiornato": "26 dic · 02:03",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -23,22 +23,6 @@
    "link_corto": "instagram.com/p/DhV560ppayf",
    "img": 3,
    "img_v": "0cc1c387"
-  },
-  {
-   "id": "harry-potter-pietra-filosofale-episodio-1-20261225",
-   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 1",
-   "quando": "ven 25 dic · 22:00",
-   "giorno": "2026-12-25",
-   "ora": "22:00",
-   "tipo": "Community",
-   "dove": "VRChat e Bigscreen · dettagli in arrivo",
-   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-1",
-   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-1",
-   "img": 5,
-   "img_v": "73f54913"
   },
   {
    "id": "harry-potter-pietra-filosofale-episodio-2-20261226",
@@ -199,9 +183,49 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-6",
    "img": 9,
    "img_v": "1b9e17c5"
+  },
+  {
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270201",
+   "titolo": "Film Night",
+   "quando": "lun 1 feb – 2 feb",
+   "giorno": "2027-02-01",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 5,
+   "img_v": "fd503366"
   }
  ],
  "news": [
+  {
+   "id": "meta-it-b2252c9ed14d",
+   "titolo": "Meta Quest, altri 9 giochi a meno di metà prezzo",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, AirFight passa da 19,99 € a 5,99 € fino al 3 gennaio. Tra le altre offerte trovi TRENCHES VR a 3,99 €…",
+   "testo": "Nello store italiano di Meta Quest, AirFight passa da 19,99 € a 5,99 € fino al 3 gennaio. Tra le altre offerte trovi TRENCHES VR a 3,99 €, Board and Ball a 0,99 €, Archer Target VR a 1,99 € e Shooting Practice a 0,49 €. Con queste aggiunte le offerte attive al 26 dicembre salgono a 232. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo…",
+   "link": "https://oculandiavr.it/n/meta-it-b2252c9ed14d",
+   "link_corto": "oculandiavr.it/n/meta-it-b2252c9ed14d",
+   "img": 1,
+   "img_v": "c981aff7"
+  },
+  {
+   "id": "itch-it-d4f4b769a787",
+   "titolo": "King of The Moon gratis da tenere su itch.io",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere King of The Moon alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
+   "testo": "Puoi aggiungere King of The Moon alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-d4f4b769a787",
+   "link_corto": "oculandiavr.it/n/itch-it-d4f4b769a787",
+   "img": 6,
+   "img_v": "a0f55d1b"
+  },
   {
    "id": "steam-it-6c46e86689cc",
    "titolo": "Synth Riders al 70% di sconto su Steam",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/steam-it-9786b0d78081",
    "img": 4,
    "img_v": "55d0d1b1"
-  },
-  {
-   "id": "itch-it-ab3f48486189",
-   "titolo": "Card Roulette gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Card Roulette alla tua raccolta gratuitamente fino al 3 gennaio alle 17:00, ora italiana. Per conservare il gioco, accedi…",
-   "testo": "Puoi aggiungere Card Roulette alla tua raccolta gratuitamente fino al 3 gennaio alle 17:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-ab3f48486189",
-   "link_corto": "oculandiavr.it/n/itch-it-ab3f48486189",
-   "img": 6,
-   "img_v": "d9877a65"
-  },
-  {
-   "id": "itch-it-dda036fd004d",
-   "titolo": "3 giochi per PC gratis da tenere su itch.io",
-   "data": "24 dic",
-   "cat": "Giochi",
-   "riga": "Il 24 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Am I Dreaming ? alla tua raccolta…",
-   "testo": "Il 24 dicembre abbiamo aggiunto 3 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Am I Dreaming ? alla tua raccolta gratuitamente fino al 3 gennaio alle 21:42, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-dda036fd004d",
-   "link_corto": "oculandiavr.it/n/itch-it-dda036fd004d",
-   "img": 1,
-   "img_v": "fab1c108"
   }
  ]
 }
