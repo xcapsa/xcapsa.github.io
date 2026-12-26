@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-26T15:25:19+0100",
- "aggiornato": "26 dic · 15:25",
+ "generato": "2026-12-26T20:04:22+0100",
+ "aggiornato": "26 dic · 20:04",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "epic-unbeatable-b83bcbb095",
+   "titolo": "UNBEATABLE gratis su Epic fino al 27 dicembre",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Su Epic Games Store puoi aggiungere UNBEATABLE alla tua libreria per PC a 0 € fino alle 17:00 del 27 dicembre 2026, ora italiana. Colpisci…",
+   "testo": "Su Epic Games Store puoi aggiungere UNBEATABLE alla tua libreria per PC a 0 € fino alle 17:00 del 27 dicembre 2026, ora italiana. Colpisci i tasti seguendo il ritmo perfetto per distruggere letteralmente il palco durante le tue esibizioni. Questa azione trasforma la tua performance in un atto di ribellione contro la legge che vieta la musica. Gestisci la tua band latitante in un'avventura narrativa dove ogni nota…",
+   "link": "https://oculandiavr.it/n/epic-unbeatable-b83bcbb095",
+   "link_corto": "oculandiavr.it/n/epic-unbeatable-b83bcbb095",
+   "img": 5,
+   "img_v": "e2a16410"
+  },
+  {
+   "id": "steam-it-a37fc60fe053",
+   "titolo": "Fragile Reflection al 60% di sconto su Steam",
+   "data": "26 dic",
+   "cat": "Giochi",
+   "riga": "Su Steam Italia il prezzo di Fragile Reflection passa da 9,25 € a 3,70 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Puoi scegliere…",
+   "testo": "Su Steam Italia il prezzo di Fragile Reflection passa da 9,25 € a 3,70 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Puoi scegliere se giocare in VR o senza visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
+   "link": "https://oculandiavr.it/n/steam-it-a37fc60fe053",
+   "link_corto": "oculandiavr.it/n/steam-it-a37fc60fe053",
+   "img": 7,
+   "img_v": "68a62f49"
+  },
+  {
    "id": "itch-it-f953b10fb43a",
    "titolo": "Legend of Kiara Dragon revival gratis da tenere su itch.io",
    "data": "26 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-d4f4b769a787",
    "img": 6,
    "img_v": "a0f55d1b"
-  },
-  {
-   "id": "steam-it-6c46e86689cc",
-   "titolo": "Synth Riders al 70% di sconto su Steam",
-   "data": "25 dic",
-   "cat": "Giochi",
-   "riga": "Su Steam Italia il prezzo di Synth Riders passa da 24,99 € a 7,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un…",
-   "testo": "Su Steam Italia il prezzo di Synth Riders passa da 24,99 € a 7,49 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Per giocare serve un visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
-   "link": "https://oculandiavr.it/n/steam-it-6c46e86689cc",
-   "link_corto": "oculandiavr.it/n/steam-it-6c46e86689cc",
-   "img": 5,
-   "img_v": "12e87506"
-  },
-  {
-   "id": "epic-deathloop-abc9b8e3fb",
-   "titolo": "DEATHLOOP gratis su Epic fino al 26 dicembre",
-   "data": "25 dic",
-   "cat": "Giochi",
-   "riga": "Su Epic Games Store puoi aggiungere DEATHLOOP alla tua libreria per PC a 0 € fino alle 17:00 del 26 dicembre 2026, ora italiana. Spara ai…",
-   "testo": "Su Epic Games Store puoi aggiungere DEATHLOOP alla tua libreria per PC a 0 € fino alle 17:00 del 26 dicembre 2026, ora italiana. Spara ai tuoi rivali per interrompere il misterioso loop temporale sull'isola di Blackreef. Vivi lo stesso giorno in eterno nei panni di Colt per cercare di uscire da questa prigionia. La tua azione diretta contro gli altri assassini cambia il corso della partita in questo sparatutto in…",
-   "link": "https://oculandiavr.it/n/epic-deathloop-abc9b8e3fb",
-   "link_corto": "oculandiavr.it/n/epic-deathloop-abc9b8e3fb",
-   "img": 7,
-   "img_v": "3a0ff5c0"
   }
  ]
 }
