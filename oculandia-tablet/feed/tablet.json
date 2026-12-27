@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-26T23:44:33+0100",
- "aggiornato": "26 dic · 23:44",
+ "generato": "2026-12-27T03:27:45+0100",
+ "aggiornato": "27 dic · 03:27",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -23,22 +23,6 @@
    "link_corto": "instagram.com/p/DhV560ppayf",
    "img": 3,
    "img_v": "0cc1c387"
-  },
-  {
-   "id": "harry-potter-pietra-filosofale-episodio-2-20261226",
-   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 2",
-   "quando": "sab 26 dic · 22:00",
-   "giorno": "2026-12-26",
-   "ora": "22:00",
-   "tipo": "Community",
-   "dove": "VRChat e Bigscreen · dettagli in arrivo",
-   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
-   "in_corso": true,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-2",
-   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-2",
-   "img": 7,
-   "img_v": "f28f0b28"
   },
   {
    "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20261228",
@@ -199,9 +183,37 @@
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 5,
    "img_v": "fd503366"
+  },
+  {
+   "id": "harry-potter-pietra-filosofale-episodio-7-20270201",
+   "titolo": "Harry Potter e la pietra filosofale · Nuova serie · Episodio 7",
+   "quando": "lun 1 feb · 22:00",
+   "giorno": "2027-02-01",
+   "ora": "22:00",
+   "tipo": "Community",
+   "dove": "VRChat e Bigscreen · dettagli in arrivo",
+   "testo": "Ci troviamo contemporaneamente su VRChat e Bigscreen.",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-7",
+   "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-7",
+   "img": 7,
+   "img_v": "e56d9c84"
   }
  ],
  "news": [
+  {
+   "id": "meta-it-e6277e9f47ff",
+   "titolo": "Meta Quest, altri 9 giochi a meno di metà prezzo",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Cold VR passa da 19,99 € a 3,99 € fino al 3 gennaio. Tra le altre offerte trovi Badaboom a 1,99 €…",
+   "testo": "Nello store italiano di Meta Quest, Cold VR passa da 19,99 € a 3,99 € fino al 3 gennaio. Tra le altre offerte trovi Badaboom a 1,99 €, Dragon Rider a 3,99 €, I Am Bug Killer a 3,99 € e Dynamic Shooting VR a 2,99 €. Con queste aggiunte le offerte attive al 27 dicembre salgono a 234. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato…",
+   "link": "https://oculandiavr.it/n/meta-it-e6277e9f47ff",
+   "link_corto": "oculandiavr.it/n/meta-it-e6277e9f47ff",
+   "img": 6,
+   "img_v": "2b74447e"
+  },
   {
    "id": "epic-unbeatable-b83bcbb095",
    "titolo": "UNBEATABLE gratis su Epic fino al 27 dicembre",
@@ -309,18 +321,6 @@
    "link_corto": "oculandiavr.it/n/meta-it-b2252c9ed14d",
    "img": 1,
    "img_v": "c981aff7"
-  },
-  {
-   "id": "itch-it-d4f4b769a787",
-   "titolo": "King of The Moon gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere King of The Moon alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
-   "testo": "Puoi aggiungere King of The Moon alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-d4f4b769a787",
-   "link_corto": "oculandiavr.it/n/itch-it-d4f4b769a787",
-   "img": 6,
-   "img_v": "a0f55d1b"
   }
  ]
 }
