@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-27T03:27:45+0100",
- "aggiornato": "27 dic · 03:27",
+ "generato": "2026-12-27T10:21:49+0100",
+ "aggiornato": "27 dic · 10:21",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "end-line-65-b5902",
+   "titolo": "END_LINE_65 offre visuale dall’alto o dal posto di guida in VR",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Blue-G Interactive Systems propone entrambe le prospettive in END_LINE_65, un gioco arcade arrivato su Steam il 24 dicembre. Si può…",
+   "testo": "Blue-G Interactive Systems propone entrambe le prospettive in END_LINE_65, un gioco arcade arrivato su Steam il 24 dicembre. Si può giocare con la visuale da dietro il manubrio oppure osservare l’azione dall’alto, come un’arena luminosa in miniatura. Lo sviluppatore indica il supporto a Steam Frame e suggerisce la visuale dall’alto a chi trova scomodi i movimenti rapidi in VR. È possibile dividere lo schermo in…",
+   "link": "https://oculandiavr.it/n/end-line-65-b5902",
+   "link_corto": "oculandiavr.it/n/end-line-65-b5902",
+   "img": 1,
+   "img_v": "91f98dd1"
+  },
+  {
+   "id": "swarm-raiders-gratis-656e9",
+   "titolo": "Swarm Raiders arriva gratis in accesso anticipato su Meta Quest",
+   "data": "27 dic",
+   "cat": "Mercato",
+   "riga": "Secondo il tracker del negozio VRDB, il nuovo gioco cooperativo di Suplife Games, Swarm Raiders, è arrivato su Meta Quest il 26 dicembre…",
+   "testo": "Secondo il tracker del negozio VRDB, il nuovo gioco cooperativo di Suplife Games, Swarm Raiders, è arrivato su Meta Quest il 26 dicembre. Il gioco è disponibile gratuitamente in accesso anticipato. Si gioca nei panni di Apelien, un personaggio simile a una scimmia. Si sale su un Buggo e si esplora un giardino con casse nascoste, uova e creature ostili. VRDB indica che il gioco supporta Quest 2, Quest 3, Quest 3S e…",
+   "link": "https://oculandiavr.it/n/swarm-raiders-gratis-656e9",
+   "link_corto": "oculandiavr.it/n/swarm-raiders-gratis-656e9",
+   "img": 10,
+   "img_v": "597173be"
+  },
+  {
    "id": "meta-it-e6277e9f47ff",
    "titolo": "Meta Quest, altri 9 giochi a meno di metà prezzo",
    "data": "27 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-2638f3d1d0e0",
    "img": 4,
    "img_v": "912fd0aa"
-  },
-  {
-   "id": "itch-it-3bbca34c7edc",
-   "titolo": "Timer Roulette gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Timer Roulette alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi…",
-   "testo": "Puoi aggiungere Timer Roulette alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-3bbca34c7edc",
-   "link_corto": "oculandiavr.it/n/itch-it-3bbca34c7edc",
-   "img": 10,
-   "img_v": "ec709821"
-  },
-  {
-   "id": "meta-it-b2252c9ed14d",
-   "titolo": "Meta Quest, altri 9 giochi a meno di metà prezzo",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Nello store italiano di Meta Quest, AirFight passa da 19,99 € a 5,99 € fino al 3 gennaio. Tra le altre offerte trovi TRENCHES VR a 3,99 €…",
-   "testo": "Nello store italiano di Meta Quest, AirFight passa da 19,99 € a 5,99 € fino al 3 gennaio. Tra le altre offerte trovi TRENCHES VR a 3,99 €, Board and Ball a 0,99 €, Archer Target VR a 1,99 € e Shooting Practice a 0,49 €. Con queste aggiunte le offerte attive al 26 dicembre salgono a 232. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo…",
-   "link": "https://oculandiavr.it/n/meta-it-b2252c9ed14d",
-   "link_corto": "oculandiavr.it/n/meta-it-b2252c9ed14d",
-   "img": 1,
-   "img_v": "c981aff7"
   }
  ]
 }
