@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-27T17:34:05+0100",
- "aggiornato": "27 dic · 17:34",
+ "generato": "2026-12-27T21:58:10+0100",
+ "aggiornato": "27 dic · 21:58",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,66 @@
  ],
  "news": [
   {
+   "id": "itch-it-274794bb18d4",
+   "titolo": "Arcade gratis su itch.io fino al 27 dicembre",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Arcade alla tua raccolta gratuitamente fino al 27 dicembre alle 23:59, ora italiana. La raccolta include sei minigiochi…",
+   "testo": "Puoi aggiungere Arcade alla tua raccolta gratuitamente fino al 27 dicembre alle 23:59, ora italiana. La raccolta include sei minigiochi, da Snake a Pong, e una classifica mondiale. Lo sviluppatore offre il download per Windows, Linux. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella…",
+   "link": "https://oculandiavr.it/n/itch-it-274794bb18d4",
+   "link_corto": "oculandiavr.it/n/itch-it-274794bb18d4",
+   "img": 2,
+   "img_v": "f0459052"
+  },
+  {
+   "id": "itch-it-45ffa5d77c69",
+   "titolo": "Property Party: Real Estate Board Game - Emlak Oyunu gratis su itch.io fino al 27 dicembre",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Property Party: Real Estate Board Game - Emlak Oyunu alla tua raccolta gratuitamente fino al 27 dicembre alle 22:00, ora…",
+   "testo": "Puoi aggiungere Property Party: Real Estate Board Game - Emlak Oyunu alla tua raccolta gratuitamente fino al 27 dicembre alle 22:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-45ffa5d77c69",
+   "link_corto": "oculandiavr.it/n/itch-it-45ffa5d77c69",
+   "img": 5,
+   "img_v": "a1ea83d6"
+  },
+  {
+   "id": "gog-it-c268dc3fb78d",
+   "titolo": "Memoria gratis su GOG fino al 28 dicembre",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Memoria alla libreria di GOG a 0 € fino al 28 dicembre alle 15:00, ora italiana. Una volta riscattato, il gioco resta nel…",
+   "testo": "Puoi aggiungere Memoria alla libreria di GOG a 0 € fino al 28 dicembre alle 15:00, ora italiana. Una volta riscattato, il gioco resta nel tuo account. Accedi a GOG e cerca il banner dell’omaggio nella pagina iniziale dello store. Controlla le condizioni prima di confermare. GOG può chiedere il consenso alle comunicazioni promozionali.",
+   "link": "https://oculandiavr.it/n/gog-it-c268dc3fb78d",
+   "link_corto": "oculandiavr.it/n/gog-it-c268dc3fb78d",
+   "img": 7,
+   "img_v": "39b950f1"
+  },
+  {
+   "id": "itch-it-e5ef9139ecb3",
+   "titolo": "2 giochi per PC gratis da tenere su itch.io",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Il 27 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Final Route alla tua raccolta…",
+   "testo": "Il 27 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Final Route alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-e5ef9139ecb3",
+   "link_corto": "oculandiavr.it/n/itch-it-e5ef9139ecb3",
+   "img": 8,
+   "img_v": "1ee5d118"
+  },
+  {
+   "id": "itch-it-601543132ebf",
+   "titolo": "Homecoming gratis da tenere su itch.io",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Homecoming alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a…",
+   "testo": "Puoi aggiungere Homecoming alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-601543132ebf",
+   "link_corto": "oculandiavr.it/n/itch-it-601543132ebf",
+   "img": 9,
+   "img_v": "e88ba57a"
+  },
+  {
    "id": "epic-monument-valley-3-fa4a46a543",
    "titolo": "Monument Valley 3 gratis su Epic fino al 28 dicembre",
    "data": "27 dic",
@@ -261,66 +321,6 @@
    "link_corto": "oculandiavr.it/n/meta-it-e6277e9f47ff",
    "img": 6,
    "img_v": "2b74447e"
-  },
-  {
-   "id": "epic-unbeatable-b83bcbb095",
-   "titolo": "UNBEATABLE gratis su Epic fino al 27 dicembre",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Su Epic Games Store puoi aggiungere UNBEATABLE alla tua libreria per PC a 0 € fino alle 17:00 del 27 dicembre 2026, ora italiana. Colpisci…",
-   "testo": "Su Epic Games Store puoi aggiungere UNBEATABLE alla tua libreria per PC a 0 € fino alle 17:00 del 27 dicembre 2026, ora italiana. Colpisci i tasti seguendo il ritmo perfetto per distruggere letteralmente il palco durante le tue esibizioni. Questa azione trasforma la tua performance in un atto di ribellione contro la legge che vieta la musica. Gestisci la tua band latitante in un'avventura narrativa dove ogni nota…",
-   "link": "https://oculandiavr.it/n/epic-unbeatable-b83bcbb095",
-   "link_corto": "oculandiavr.it/n/epic-unbeatable-b83bcbb095",
-   "img": 5,
-   "img_v": "e2a16410"
-  },
-  {
-   "id": "steam-it-a37fc60fe053",
-   "titolo": "Fragile Reflection al 60% di sconto su Steam",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Su Steam Italia il prezzo di Fragile Reflection passa da 9,25 € a 3,70 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Puoi scegliere…",
-   "testo": "Su Steam Italia il prezzo di Fragile Reflection passa da 9,25 € a 3,70 € fino al 4 gennaio 2027 alle 19:00, ora italiana. Puoi scegliere se giocare in VR o senza visore. Prima di acquistare, controlla i requisiti del PC e il supporto per il tuo modello nella scheda di Steam.",
-   "link": "https://oculandiavr.it/n/steam-it-a37fc60fe053",
-   "link_corto": "oculandiavr.it/n/steam-it-a37fc60fe053",
-   "img": 7,
-   "img_v": "68a62f49"
-  },
-  {
-   "id": "itch-it-f953b10fb43a",
-   "titolo": "Legend of Kiara Dragon revival gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Legend of Kiara Dragon revival alla tua raccolta gratuitamente fino al 31 dicembre alle 06:12, ora italiana. Per…",
-   "testo": "Puoi aggiungere Legend of Kiara Dragon revival alla tua raccolta gratuitamente fino al 31 dicembre alle 06:12, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-f953b10fb43a",
-   "link_corto": "oculandiavr.it/n/itch-it-f953b10fb43a",
-   "img": 2,
-   "img_v": "73db08a2"
-  },
-  {
-   "id": "itch-it-6fd04f9ea805",
-   "titolo": "2 giochi per PC gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Maqlob alla tua raccolta…",
-   "testo": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Maqlob alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-6fd04f9ea805",
-   "link_corto": "oculandiavr.it/n/itch-it-6fd04f9ea805",
-   "img": 8,
-   "img_v": "0007053e"
-  },
-  {
-   "id": "unstruck-corregge-vr-3c773",
-   "titolo": "UnsTruck corregge la VR con la patch 0.199.14",
-   "data": "26 dic",
-   "cat": "Hardware",
-   "riga": "WIMI afferma che la versione 0.199.14 risolve il problema della schermata grigia e che la correzione è stata testata su Quest 3S tramite…",
-   "testo": "WIMI afferma che la versione 0.199.14 risolve il problema della schermata grigia e che la correzione è stata testata su Quest 3S tramite SteamVR. Secondo lo studio, un aggiornamento del motore aveva compromesso la VR poco prima dell’ingresso del gioco in Accesso anticipato, il 16 dicembre. I requisiti PC indicano un visore con runtime OpenXR, per esempio SteamVR. Il gioco traccia la posizione della testa per…",
-   "link": "https://oculandiavr.it/n/unstruck-corregge-vr-3c773",
-   "link_corto": "oculandiavr.it/n/unstruck-corregge-vr-3c773",
-   "img": 9,
-   "img_v": "43d5075d"
   }
  ]
 }
