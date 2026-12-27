@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-27T10:21:49+0100",
- "aggiornato": "27 dic · 10:21",
+ "generato": "2026-12-27T17:34:05+0100",
+ "aggiornato": "27 dic · 17:34",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "epic-monument-valley-3-fa4a46a543",
+   "titolo": "Monument Valley 3 gratis su Epic fino al 28 dicembre",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Su Epic Games Store puoi aggiungere Monument Valley 3 alla tua libreria per PC a 0 € fino alle 17:00 del 28 dicembre 2026, ora italiana…",
+   "testo": "Su Epic Games Store puoi aggiungere Monument Valley 3 alla tua libreria per PC a 0 € fino alle 17:00 del 28 dicembre 2026, ora italiana. Guida Noor attraverso una serie di splendide illusioni per risolvere enigmi suggestivi. Muovi la protagonista in questo vasto mondo per scoprire i segreti della Luce sacra. La tua ricerca trasforma l'intero scenario e ti permette di esplorare un nuovo capitolo ricco di rompicapo…",
+   "link": "https://oculandiavr.it/n/epic-monument-valley-3-fa4a46a543",
+   "link_corto": "oculandiavr.it/n/epic-monument-valley-3-fa4a46a543",
+   "img": 3,
+   "img_v": "a53050ed"
+  },
+  {
+   "id": "kubb-viking-throwing-eae63",
+   "titolo": "Kubb: Viking Throwing Game arriva su Steam Frame e SteamVR",
+   "data": "27 dic",
+   "cat": "Giochi",
+   "riga": "Layton Labs ha pubblicato Kubb: Viking Throwing Game su Steam il 18 dicembre. Ispirato al gioco svedese noto anche come scacchi vichinghi…",
+   "testo": "Layton Labs ha pubblicato Kubb: Viking Throwing Game su Steam il 18 dicembre. Ispirato al gioco svedese noto anche come scacchi vichinghi, il gioco ora funziona su Steam Frame e sugli altri visori SteamVR. Per colpire il re al centro, bisogna prima abbattere i blocchi della squadra avversaria. Si può lanciare oscillando il braccio oppure tirando indietro la mano, una modalità utile se il soffitto è basso o c'è una…",
+   "link": "https://oculandiavr.it/n/kubb-viking-throwing-eae63",
+   "link_corto": "oculandiavr.it/n/kubb-viking-throwing-eae63",
+   "img": 4,
+   "img_v": "b122b5aa"
+  },
+  {
    "id": "end-line-65-b5902",
    "titolo": "END_LINE_65 offre visuale dall’alto o dal posto di guida in VR",
    "data": "27 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/unstruck-corregge-vr-3c773",
    "img": 9,
    "img_v": "43d5075d"
-  },
-  {
-   "id": "itch-it-9193843efb35",
-   "titolo": "Santa's Naughty List gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Santa's Naughty List alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco…",
-   "testo": "Puoi aggiungere Santa's Naughty List alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-9193843efb35",
-   "link_corto": "oculandiavr.it/n/itch-it-9193843efb35",
-   "img": 3,
-   "img_v": "bdf02109"
-  },
-  {
-   "id": "itch-it-2638f3d1d0e0",
-   "titolo": "2 giochi per PC gratis da tenere su itch.io",
-   "data": "26 dic",
-   "cat": "Giochi",
-   "riga": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Underspin alla tua raccolta…",
-   "testo": "Il 26 dicembre abbiamo aggiunto 2 giochi completi all’elenco degli omaggi su itch.io. Puoi aggiungere Underspin alla tua raccolta gratuitamente fino al 8 gennaio alle 06:59, ora italiana. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-2638f3d1d0e0",
-   "link_corto": "oculandiavr.it/n/itch-it-2638f3d1d0e0",
-   "img": 4,
-   "img_v": "912fd0aa"
   }
  ]
 }
