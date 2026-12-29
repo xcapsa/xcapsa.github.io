@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-28T19:54:21+0100",
- "aggiornato": "28 dic · 19:54",
+ "generato": "2026-12-29T03:19:07+0100",
+ "aggiornato": "29 dic · 03:19",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -23,22 +23,6 @@
    "link_corto": "instagram.com/p/DhV560ppayf",
    "img": 3,
    "img_v": "0cc1c387"
-  },
-  {
-   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20261228",
-   "titolo": "Film Night",
-   "quando": "lun 28 dic – 29 dic",
-   "giorno": "2026-12-28",
-   "ora": "21:00",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
-   "in_corso": false,
-   "iscrizioni_chiuse": false,
-   "link": "https://oculandiavr.it/events?tipo=film",
-   "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 6,
-   "img_v": "fd503366"
   },
   {
    "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270104",
@@ -199,9 +183,109 @@
    "link_corto": "oculandiavr.it/cinema-oculandia-natale-2026.html#episodio-7",
    "img": 7,
    "img_v": "e56d9c84"
+  },
+  {
+   "id": "series-9405576e-c5b6-43f8-8467-6f483c718b39-20270208",
+   "titolo": "Film Night",
+   "quando": "lun 8 feb – 9 feb",
+   "giorno": "2027-02-08",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "Il lunedì sera lo passiamo al cinema, insieme! Ogni lunedì alle 21:00 ci ritroviamo nella stanza Oculandia su Bigscreen. Il film lo scegliamo insieme tramite votazione: proponi i tuoi titoli preferiti e vota le proposte della community…",
+   "in_corso": false,
+   "iscrizioni_chiuse": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 6,
+   "img_v": "fd503366"
   }
  ],
  "news": [
+  {
+   "id": "itch-it-047079e7bc55",
+   "titolo": "Puzzle Box Island gratis su itch.io fino al 5 gennaio",
+   "data": "29 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Puzzle Box Island alla tua raccolta gratuitamente fino al 5 gennaio alle 00:42, ora italiana. È un’avventura. Lo…",
+   "testo": "Puoi aggiungere Puzzle Box Island alla tua raccolta gratuitamente fino al 5 gennaio alle 00:42, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-047079e7bc55",
+   "link_corto": "oculandiavr.it/n/itch-it-047079e7bc55",
+   "img": 4,
+   "img_v": "a5eb21a6"
+  },
+  {
+   "id": "meta-it-a034609ab1c0",
+   "titolo": "Meta Quest, altri 8 giochi a meno di metà prezzo",
+   "data": "29 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Tarot passa da 17,99 € a 3,99 € fino al 3 gennaio. Tra le altre offerte trovi POLYGORE a 3,99 €, Sunny…",
+   "testo": "Nello store italiano di Meta Quest, Tarot passa da 17,99 € a 3,99 € fino al 3 gennaio. Tra le altre offerte trovi POLYGORE a 3,99 €, Sunny Beach Volleyball a 3,99 €, Heroes of Flatlandia VR a 0,99 € e Deus Ex Machina: Episode 1 a 2,99 €. Con queste aggiunte le offerte attive al 29 dicembre salgono a 245. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già…",
+   "link": "https://oculandiavr.it/n/meta-it-a034609ab1c0",
+   "link_corto": "oculandiavr.it/n/meta-it-a034609ab1c0",
+   "img": 5,
+   "img_v": "307e223f"
+  },
+  {
+   "id": "itch-it-c00ef44262a4",
+   "titolo": "ジタクケイビ gratis su itch.io fino al 5 gennaio",
+   "data": "29 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere ジタクケイビ alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo sviluppatore offre…",
+   "testo": "Puoi aggiungere ジタクケイビ alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows, macOS. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-c00ef44262a4",
+   "link_corto": "oculandiavr.it/n/itch-it-c00ef44262a4",
+   "img": 6,
+   "img_v": "57dffb55"
+  },
+  {
+   "id": "itch-it-9a2b92430f45",
+   "titolo": "Bloodmoon Forest gratis su itch.io fino al 5 gennaio",
+   "data": "28 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Bloodmoon Forest alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il…",
+   "testo": "Puoi aggiungere Bloodmoon Forest alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-9a2b92430f45",
+   "link_corto": "oculandiavr.it/n/itch-it-9a2b92430f45",
+   "img": 7,
+   "img_v": "46b87b63"
+  },
+  {
+   "id": "itch-it-d23c9e2a3cf8",
+   "titolo": "Tubey! - 3D Low-Poly Parkour Game gratis su itch.io fino al 5 gennaio",
+   "data": "28 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Tubey! - 3D Low-Poly Parkour Game alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un…",
+   "testo": "Puoi aggiungere Tubey! - 3D Low-Poly Parkour Game alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-d23c9e2a3cf8",
+   "link_corto": "oculandiavr.it/n/itch-it-d23c9e2a3cf8",
+   "img": 8,
+   "img_v": "75ca3169"
+  },
+  {
+   "id": "itch-it-1164a3661798",
+   "titolo": "Still Alive gratis su itch.io fino al 5 gennaio",
+   "data": "28 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Still Alive alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download…",
+   "testo": "Puoi aggiungere Still Alive alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows, macOS. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-1164a3661798",
+   "link_corto": "oculandiavr.it/n/itch-it-1164a3661798",
+   "img": 9,
+   "img_v": "6663841e"
+  },
+  {
+   "id": "itch-it-dbc946ed4e4f",
+   "titolo": "Adventure Bot : Action platformer game gratis su itch.io fino al 5 gennaio",
+   "data": "28 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Adventure Bot : Action platformer game alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un…",
+   "testo": "Puoi aggiungere Adventure Bot : Action platformer game alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows, Linux. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è…",
+   "link": "https://oculandiavr.it/n/itch-it-dbc946ed4e4f",
+   "link_corto": "oculandiavr.it/n/itch-it-dbc946ed4e4f",
+   "img": 10,
+   "img_v": "a91d78f9"
+  },
   {
    "id": "itch-it-7514304fc64a",
    "titolo": "Easy as Pi gratis su itch.io fino al 5 gennaio",
@@ -237,90 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-b43f06494339",
    "img": 3,
    "img_v": "16e45ef2"
-  },
-  {
-   "id": "epic-alien-isolation-b4159eed82",
-   "titolo": "Alien: Isolation gratis su Epic fino al 29 dicembre",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Su Epic Games Store puoi aggiungere Alien: Isolation alla tua libreria per PC a 0 € fino alle 17:00 del 29 dicembre 2026, ora italiana…",
-   "testo": "Su Epic Games Store puoi aggiungere Alien: Isolation alla tua libreria per PC a 0 € fino alle 17:00 del 29 dicembre 2026, ora italiana. Cerca risorse scarse e costruisci soluzioni improvvisate per sopravvivere in questo mondo pericoloso. Usi il tuo ingegno per affrontare un Alien spietato e imprevedibile mentre esplori l'ambiente. Questa lotta per la salvezza ti permette di scoprire la verità sulla scomparsa di tua…",
-   "link": "https://oculandiavr.it/n/epic-alien-isolation-b4159eed82",
-   "link_corto": "oculandiavr.it/n/epic-alien-isolation-b4159eed82",
-   "img": 4,
-   "img_v": "757660e9"
-  },
-  {
-   "id": "itch-it-8c1d655a11ec",
-   "titolo": "S.A.S.H - Social Anxiety Survival Horror gratis su itch.io fino al 5 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere S.A.S.H - Social Anxiety Survival Horror alla tua raccolta gratuitamente fino al 5 gennaio alle 01:00, ora italiana. È un…",
-   "testo": "Puoi aggiungere S.A.S.H - Social Anxiety Survival Horror alla tua raccolta gratuitamente fino al 5 gennaio alle 01:00, ora italiana. È un gioco di simulazione. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è…",
-   "link": "https://oculandiavr.it/n/itch-it-8c1d655a11ec",
-   "link_corto": "oculandiavr.it/n/itch-it-8c1d655a11ec",
-   "img": 5,
-   "img_v": "dfef574b"
-  },
-  {
-   "id": "itch-it-b81f810a4021",
-   "titolo": "Scattered Lives - The Noir Age gratis su itch.io fino al 5 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Scattered Lives - The Noir Age alla tua raccolta gratuitamente fino al 5 gennaio alle 01:00, ora italiana. Lo sviluppatore…",
-   "testo": "Puoi aggiungere Scattered Lives - The Noir Age alla tua raccolta gratuitamente fino al 5 gennaio alle 01:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-b81f810a4021",
-   "link_corto": "oculandiavr.it/n/itch-it-b81f810a4021",
-   "img": 6,
-   "img_v": "f849bedf"
-  },
-  {
-   "id": "itch-it-395faecd4b87",
-   "titolo": "Оторопевшее Соучастие gratis su itch.io fino al 4 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Оторопевшее Соучастие alla tua raccolta gratuitamente fino al 4 gennaio alle 23:00, ora italiana. È un’avventura. Lo…",
-   "testo": "Puoi aggiungere Оторопевшее Соучастие alla tua raccolta gratuitamente fino al 4 gennaio alle 23:00, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-395faecd4b87",
-   "link_corto": "oculandiavr.it/n/itch-it-395faecd4b87",
-   "img": 7,
-   "img_v": "b08a75c2"
-  },
-  {
-   "id": "itch-it-4060eeba389d",
-   "titolo": "Weapon Rearing gratis su itch.io fino al 4 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Weapon Rearing alla tua raccolta gratuitamente fino al 4 gennaio alle 16:00, ora italiana. Lo sviluppatore offre il…",
-   "testo": "Puoi aggiungere Weapon Rearing alla tua raccolta gratuitamente fino al 4 gennaio alle 16:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-4060eeba389d",
-   "link_corto": "oculandiavr.it/n/itch-it-4060eeba389d",
-   "img": 8,
-   "img_v": "3eb9d34c"
-  },
-  {
-   "id": "itch-it-25d4fe0b62ee",
-   "titolo": "Eternal Reverie Remastered gratis su itch.io fino al 2 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere (FREE GAME) Eternal Reverie Remastered alla tua raccolta gratuitamente fino al 2 gennaio alle 05:59, ora italiana. È…",
-   "testo": "Puoi aggiungere (FREE GAME) Eternal Reverie Remastered alla tua raccolta gratuitamente fino al 2 gennaio alle 05:59, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-25d4fe0b62ee",
-   "link_corto": "oculandiavr.it/n/itch-it-25d4fe0b62ee",
-   "img": 9,
-   "img_v": "969f0e6a"
-  },
-  {
-   "id": "itch-it-05e8766c1d11",
-   "titolo": "13 Nights at Iceland - The Yule Lads gratis su itch.io fino al 2 gennaio",
-   "data": "28 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere (FREE CHRISTMAS GAME) 13 Nights at Iceland - The Yule Lads alla tua raccolta gratuitamente fino al 2 gennaio alle 05:59…",
-   "testo": "Puoi aggiungere (FREE CHRISTMAS GAME) 13 Nights at Iceland - The Yule Lads alla tua raccolta gratuitamente fino al 2 gennaio alle 05:59, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-05e8766c1d11",
-   "link_corto": "oculandiavr.it/n/itch-it-05e8766c1d11",
-   "img": 10,
-   "img_v": "75407d58"
   }
  ]
 }
