@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-30T12:45:42+0100",
- "aggiornato": "30 dic · 12:45",
+ "generato": "2026-12-30T20:25:00+0100",
+ "aggiornato": "30 dic · 20:25",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "epic-another-crab-s-treasure-cbcb8744ef",
+   "titolo": "Another Crab's Treasure gratis su Epic fino al 31 dicembre",
+   "data": "30 dic",
+   "cat": "Giochi",
+   "riga": "Su Epic Games Store puoi aggiungere Another Crab's Treasure alla tua libreria per PC a 0 € fino alle 17:00 del 31 dicembre 2026, ora…",
+   "testo": "Su Epic Games Store puoi aggiungere Another Crab's Treasure alla tua libreria per PC a 0 € fino alle 17:00 del 31 dicembre 2026, ora italiana. Recupera la tua conchiglia perduta attraverso una caccia al tesoro in un colorato regno sottomarino. Questa missione ti permette di esplorare un mondo sull'orlo del collasso per ritrovare il tuo prezioso oggetto. Affronti questa sfida nel secondo gioco creato da AGGRO CRAB.",
+   "link": "https://oculandiavr.it/n/epic-another-crab-s-treasure-cbcb8744ef",
+   "link_corto": "oculandiavr.it/n/epic-another-crab-s-treasure-cbcb8744ef",
+   "img": 7,
+   "img_v": "4654e6ff"
+  },
+  {
+   "id": "gog-it-0113f532597d",
+   "titolo": "Anna's Quest gratis su GOG fino al 2 gennaio",
+   "data": "30 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Anna's Quest alla libreria di GOG a 0 € fino al 2 gennaio alle 15:00, ora italiana. Una volta riscattato, il gioco resta…",
+   "testo": "Puoi aggiungere Anna's Quest alla libreria di GOG a 0 € fino al 2 gennaio alle 15:00, ora italiana. Una volta riscattato, il gioco resta nel tuo account. Accedi a GOG e cerca il banner dell’omaggio nella pagina iniziale dello store. Controlla le condizioni prima di confermare. GOG può chiedere il consenso alle comunicazioni promozionali.",
+   "link": "https://oculandiavr.it/n/gog-it-0113f532597d",
+   "link_corto": "oculandiavr.it/n/gog-it-0113f532597d",
+   "img": 8,
+   "img_v": "90ba1381"
+  },
+  {
    "id": "steam-it-efa355dcdaf8",
    "titolo": "Arise from Shadows al 75% di sconto su Steam",
    "data": "30 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-62de2493340a",
    "img": 6,
    "img_v": "2c7646b9"
-  },
-  {
-   "id": "itch-it-c756ef3d5746",
-   "titolo": "Zombie Horde.io gratis su itch.io fino al 5 gennaio",
-   "data": "29 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Zombie Horde.io alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il…",
-   "testo": "Puoi aggiungere Zombie Horde.io alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-c756ef3d5746",
-   "link_corto": "oculandiavr.it/n/itch-it-c756ef3d5746",
-   "img": 7,
-   "img_v": "dbd715d6"
-  },
-  {
-   "id": "itch-it-f3c616518741",
-   "titolo": "Survive The Crazy Disasters 2 gratis su itch.io fino al 5 gennaio",
-   "data": "29 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Survive The Crazy Disasters 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform…",
-   "testo": "Puoi aggiungere Survive The Crazy Disasters 2 alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-f3c616518741",
-   "link_corto": "oculandiavr.it/n/itch-it-f3c616518741",
-   "img": 8,
-   "img_v": "b3b33ef5"
   }
  ]
 }
