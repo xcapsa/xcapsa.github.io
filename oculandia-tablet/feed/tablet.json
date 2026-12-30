@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-30T00:26:44+0100",
- "aggiornato": "30 dic · 00:26",
+ "generato": "2026-12-30T04:42:24+0100",
+ "aggiornato": "30 dic · 04:42",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,30 @@
  ],
  "news": [
   {
+   "id": "itch-it-cac4a49debb5",
+   "titolo": "ALIEN WAR - Invasion Reserved gratis su itch.io fino al 5 gennaio",
+   "data": "30 dic",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere ALIEN WAR - Invasion Reserved alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco…",
+   "testo": "Puoi aggiungere ALIEN WAR - Invasion Reserved alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore offre il download per Windows, macOS. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-cac4a49debb5",
+   "link_corto": "oculandiavr.it/n/itch-it-cac4a49debb5",
+   "img": 9,
+   "img_v": "5bf29828"
+  },
+  {
+   "id": "meta-it-f4196d84dfb1",
+   "titolo": "Meta Quest, altri 3 giochi a meno di metà prezzo",
+   "data": "30 dic",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Skill Issue VR passa da 2,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Combat Search…",
+   "testo": "Nello store italiano di Meta Quest, Skill Issue VR passa da 2,99 € a 0,99 € fino al 3 gennaio. Tra le altre offerte trovi Combat Search Rescue a 3,99 € e Chrome Rush: Cyberpunk Arena a 5,99 €. Con queste aggiunte le offerte attive al 30 dicembre salgono a 239. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store.",
+   "link": "https://oculandiavr.it/n/meta-it-f4196d84dfb1",
+   "link_corto": "oculandiavr.it/n/meta-it-f4196d84dfb1",
+   "img": 10,
+   "img_v": "21b555b6"
+  },
+  {
    "id": "epic-the-survivalists-e461372c32",
    "titolo": "The Survivalists gratis su Epic fino al 30 dicembre",
    "data": "29 dic",
@@ -297,30 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-878cf89ae2fd",
    "img": 3,
    "img_v": "871cf06b"
-  },
-  {
-   "id": "itch-it-8e1a0924dc63",
-   "titolo": "Z invasion gratis su itch.io fino al 5 gennaio",
-   "data": "29 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Z invasion alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo…",
-   "testo": "Puoi aggiungere Z invasion alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-8e1a0924dc63",
-   "link_corto": "oculandiavr.it/n/itch-it-8e1a0924dc63",
-   "img": 9,
-   "img_v": "44d1f538"
-  },
-  {
-   "id": "itch-it-ea2b9a54e279",
-   "titolo": "Combat - 2D Pixel Multiplayer Arena gratis su itch.io fino al 5 gennaio",
-   "data": "29 dic",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Combat - 2D Pixel Multiplayer Arena alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco…",
-   "testo": "Puoi aggiungere Combat - 2D Pixel Multiplayer Arena alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-ea2b9a54e279",
-   "link_corto": "oculandiavr.it/n/itch-it-ea2b9a54e279",
-   "img": 10,
-   "img_v": "9f92021b"
   }
  ]
 }
