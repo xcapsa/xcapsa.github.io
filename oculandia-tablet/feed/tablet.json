@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2027-01-01T20:44:43+0100",
- "aggiornato": "1 gen · 20:44",
+ "generato": "2027-01-02T02:10:13+0100",
+ "aggiornato": "2 gen · 02:10",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -203,6 +203,78 @@
  ],
  "news": [
   {
+   "id": "itch-it-68abc348e4a9",
+   "titolo": "The Final Death gratis su itch.io fino al 5 gennaio",
+   "data": "2 gen",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere The Final Death alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo…",
+   "testo": "Puoi aggiungere The Final Death alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-68abc348e4a9",
+   "link_corto": "oculandiavr.it/n/itch-it-68abc348e4a9",
+   "img": 1,
+   "img_v": "23be9da2"
+  },
+  {
+   "id": "itch-it-441e944726fa",
+   "titolo": "Will Glow the Wisp gratis su itch.io fino al 5 gennaio",
+   "data": "2 gen",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Will Glow the Wisp alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo…",
+   "testo": "Puoi aggiungere Will Glow the Wisp alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-441e944726fa",
+   "link_corto": "oculandiavr.it/n/itch-it-441e944726fa",
+   "img": 2,
+   "img_v": "b5943b3c"
+  },
+  {
+   "id": "meta-it-686d737432f7",
+   "titolo": "Guitar Reality a 3,99 € su Meta Quest",
+   "data": "2 gen",
+   "cat": "Giochi",
+   "riga": "Nello store italiano di Meta Quest, Guitar Reality passa da 8,99 € a 3,99 € fino al 3 gennaio. Con queste aggiunte le offerte attive al 2…",
+   "testo": "Nello store italiano di Meta Quest, Guitar Reality passa da 8,99 € a 3,99 € fino al 3 gennaio. Con queste aggiunte le offerte attive al 2 gennaio salgono a 229. Nell’elenco puoi cercare un gioco per nome e controllare il prezzo e i visori compatibili. Lo sconto è già incluso nel prezzo indicato dallo store.",
+   "link": "https://oculandiavr.it/n/meta-it-686d737432f7",
+   "link_corto": "oculandiavr.it/n/meta-it-686d737432f7",
+   "img": 3,
+   "img_v": "ea964667"
+  },
+  {
+   "id": "itch-it-171d1f22969f",
+   "titolo": "2 player snake gratis su itch.io fino al 5 gennaio",
+   "data": "1 gen",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere 2 player snake alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il…",
+   "testo": "Puoi aggiungere 2 player snake alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows, macOS, Linux. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-171d1f22969f",
+   "link_corto": "oculandiavr.it/n/itch-it-171d1f22969f",
+   "img": 8,
+   "img_v": "fbed5f6d"
+  },
+  {
+   "id": "itch-it-53eb17bb000d",
+   "titolo": "Rock paper scissor gratis su itch.io fino al 5 gennaio",
+   "data": "1 gen",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Rock paper scissor alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il…",
+   "testo": "Puoi aggiungere Rock paper scissor alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows, macOS, Linux. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-53eb17bb000d",
+   "link_corto": "oculandiavr.it/n/itch-it-53eb17bb000d",
+   "img": 9,
+   "img_v": "7490e44e"
+  },
+  {
+   "id": "itch-it-d5e25eb06ca4",
+   "titolo": "Warrior's Ascent gratis su itch.io fino al 5 gennaio",
+   "data": "1 gen",
+   "cat": "Giochi",
+   "riga": "Puoi aggiungere Warrior's Ascent alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo…",
+   "testo": "Puoi aggiungere Warrior's Ascent alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows, Linux. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
+   "link": "https://oculandiavr.it/n/itch-it-d5e25eb06ca4",
+   "link_corto": "oculandiavr.it/n/itch-it-d5e25eb06ca4",
+   "img": 10,
+   "img_v": "b1e65be3"
+  },
+  {
    "id": "itch-it-e46d3b732365",
    "titolo": "snake2-by-Yukandhan gratis su itch.io fino al 5 gennaio",
    "data": "1 gen",
@@ -249,78 +321,6 @@
    "link_corto": "oculandiavr.it/n/itch-it-111a324a3698",
    "img": 7,
    "img_v": "d447c5d9"
-  },
-  {
-   "id": "itch-it-3834b1d8744d",
-   "titolo": "Euli Beuli COLLECTION gratis su itch.io fino al 5 gennaio",
-   "data": "1 gen",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Euli Beuli COLLECTION alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo…",
-   "testo": "Puoi aggiungere Euli Beuli COLLECTION alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows, macOS. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-3834b1d8744d",
-   "link_corto": "oculandiavr.it/n/itch-it-3834b1d8744d",
-   "img": 8,
-   "img_v": "d5aa99a9"
-  },
-  {
-   "id": "itch-it-dad3a7507a54",
-   "titolo": "Prisma Road gratis su itch.io fino al 5 gennaio",
-   "data": "1 gen",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Prisma Road alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore…",
-   "testo": "Puoi aggiungere Prisma Road alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un platform. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-dad3a7507a54",
-   "link_corto": "oculandiavr.it/n/itch-it-dad3a7507a54",
-   "img": 9,
-   "img_v": "400e1dea"
-  },
-  {
-   "id": "cut-to-action-7ae61",
-   "titolo": "Cut to Action VR arriva in accesso anticipato su Quest con riprese da rimontare",
-   "data": "1 gen",
-   "cat": "Mercato",
-   "riga": "Cut to Action VR è un gioco gratuito per Quest in cui si interpreta sia la star sia il regista. VRDB indica il 31 dicembre come data di…",
-   "testo": "Cut to Action VR è un gioco gratuito per Quest in cui si interpreta sia la star sia il regista. VRDB indica il 31 dicembre come data di uscita in accesso anticipato su Quest 2, Quest Pro, Quest 3 e Quest 3S. Quando si chiama «Cut», si possono raccogliere gli oggetti di scena, spostarli sul set o rimuoverli, per poi rimetterli. Dopo una ripresa riuscita, il gioco registra la performance e un regista automatico monta…",
-   "link": "https://oculandiavr.it/n/cut-to-action-7ae61",
-   "link_corto": "oculandiavr.it/n/cut-to-action-7ae61",
-   "img": 10,
-   "img_v": "7b6255ab"
-  },
-  {
-   "id": "itch-it-2f542dbfea7a",
-   "titolo": "The Last Silence gratis su itch.io fino al 5 gennaio",
-   "data": "1 gen",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere The Last Silence alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il…",
-   "testo": "Puoi aggiungere The Last Silence alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-2f542dbfea7a",
-   "link_corto": "oculandiavr.it/n/itch-it-2f542dbfea7a",
-   "img": 1,
-   "img_v": "a147c9a0"
-  },
-  {
-   "id": "itch-it-0216b3d60d21",
-   "titolo": "Bytak gratis su itch.io fino al 5 gennaio",
-   "data": "1 gen",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Bytak alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo sviluppatore offre il…",
-   "testo": "Puoi aggiungere Bytak alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un’avventura. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-0216b3d60d21",
-   "link_corto": "oculandiavr.it/n/itch-it-0216b3d60d21",
-   "img": 2,
-   "img_v": "9b4bff70"
-  },
-  {
-   "id": "itch-it-2e5226e9722e",
-   "titolo": "Use Fish gratis su itch.io fino al 5 gennaio",
-   "data": "1 gen",
-   "cat": "Giochi",
-   "riga": "Puoi aggiungere Use Fish alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore…",
-   "testo": "Puoi aggiungere Use Fish alla tua raccolta gratuitamente fino al 5 gennaio alle 19:00, ora italiana. È un gioco d’azione. Lo sviluppatore offre il download per Windows. Per conservare il gioco, accedi a itch.io, apri la scheda e scegli “Download or claim”. Seleziona l’opzione per aggiungere il titolo al tuo account a zero e verifica che compaia nella libreria. La donazione è facoltativa.",
-   "link": "https://oculandiavr.it/n/itch-it-2e5226e9722e",
-   "link_corto": "oculandiavr.it/n/itch-it-2e5226e9722e",
-   "img": 3,
-   "img_v": "b9b21b0d"
   }
  ]
 }
